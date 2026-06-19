@@ -1,0 +1,413 @@
+openapi: "3.0.3"
+info:
+  title: Triagem Agentic - API read-only
+  description: >
+    API de consulta usada pelo agente LLM de triagem automotiva.
+    Apenas metodos GET. Nenhum endpoint grava, altera ou remove dados.
+  version: "1.0.0"
+
+servers:
+  - url: https://api.oficina.example/v1
+    description: Producao
+
+tags:
+  - name: garages
+    description: Consulta de oficinas mecanicas
+  - name: resolutions
+    description: Consulta de casos historicos de reparo
+
+paths:
+  /garages:
+    get:
+      operationId: searchGarages
+      summary: Busca oficinas mecanicas
+      description: >
+        Retorna oficinas filtradas por localizacao, marca atendida,
+        especialidade tecnica, peca reparavel, certificacao EV e nota minima.
+        Todos os parametros sao opcionais e combinaveis.
+      tags:
+        - garages
+      parameters:
+        - name: country
+          in: query
+          description: Pais da oficina (ex: UK, BR, PT)
+          schema:
+            type: string
+            example: UK
+        - name: city
+          in: query
+          description: Cidade da oficina
+          schema:
+            type: string
+            example: London
+        - name: brand
+          in: query
+          description: Marca de veiculo atendida (deve constar em supported_brands)
+          schema:
+            type: string
+            example: Volkswagen
+        - name: specialism
+          in: query
+          description: Especialidade tecnica requerida
+          schema:
+            type: string
+            enum:
+              - brakes
+              - electrical
+              - cooling
+              - engine_management
+              - engine
+              - steering_suspension
+              - transmission
+              - hvac
+              - tyres
+              - emissions
+              - fuel_system
+              - bodywork_accessories
+              - diagnostics
+            example: brakes
+        - name: part
+          in: query
+          description: Peca ou item reparavel (deve constar em serviceable_parts)
+          schema:
+            type: string
+            example: front brake pads
+        - name: certified_ev
+          in: query
+          description: Filtrar apenas oficinas certificadas para veiculos eletricos
+          schema:
+            type: boolean
+            example: false
+        - name: min_rating
+          in: query
+          description: Nota minima de avaliacao (0.0 a 5.0)
+          schema:
+            type: number
+            format: float
+            minimum: 0
+            maximum: 5
+            example: 4.0
+      responses:
+        "200":
+          description: Lista de oficinas encontradas
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GarageList"
+              example:
+                total: 1
+                items:
+                  - garage_id: GAR-0001
+                    name: North London Auto Centre
+                    country: UK
+                    city: London
+                    lat: 51.5641
+                    long: -0.1018
+                    supported_brands: [Volkswagen, Audi, Skoda, Seat]
+                    specialisms: [engine_management, electrical, diagnostics]
+                    certified_ev: false
+                    capacity_per_day: 8
+                    serviceable_parts: [ignition coil, spark plug]
+                    num_ramps: 6
+                    rating: 4.5
+                    phone: "+44 20 7946 0001"
+        "400":
+          description: Parametros invalidos
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Error"
+
+  /resolutions:
+    get:
+      operationId: searchResolutions
+      summary: Busca casos historicos de reparo
+      description: >
+        Retorna registros de resolucoes tecnicas para apoiar a pre-triagem.
+        O parametro `q` realiza busca textual em customer_description e resolution.
+        Todos os parametros sao opcionais e combinaveis.
+      tags:
+        - resolutions
+      parameters:
+        - name: fault_category
+          in: query
+          description: Categoria da falha
+          schema:
+            type: string
+            enum:
+              - brakes
+              - electrical
+              - cooling
+              - engine_management
+              - engine
+              - steering_suspension
+              - transmission
+              - hvac
+              - tyres
+              - emissions
+              - fuel_system
+              - bodywork_accessories
+            example: brakes
+        - name: urgency
+          in: query
+          description: Nivel de urgencia do caso
+          schema:
+            type: string
+            enum:
+              - do-not-drive
+              - drive-to-nearest
+              - book-in
+            example: drive-to-nearest
+        - name: make
+          in: query
+          description: Marca do veiculo
+          schema:
+            type: string
+            example: Volkswagen
+        - name: model
+          in: query
+          description: Modelo do veiculo
+          schema:
+            type: string
+            example: Golf
+        - name: engine_type
+          in: query
+          description: Tipo de motor
+          schema:
+            type: string
+            enum:
+              - petrol
+              - diesel
+              - electric
+              - hybrid
+            example: petrol
+        - name: part
+          in: query
+          description: Peca utilizada na resolucao (deve constar em parts_needed)
+          schema:
+            type: string
+            example: brake pad
+        - name: q
+          in: query
+          description: Busca textual livre em customer_description e resolution
+          schema:
+            type: string
+            example: grinding noise
+      responses:
+        "200":
+          description: Lista de casos historicos encontrados
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ResolutionList"
+              example:
+                total: 1
+                items:
+                  - repair_id: REP-0001
+                    customer_description: "There's a grinding noise when I press the brakes..."
+                    fault_category: brakes
+                    urgency: drive-to-nearest
+                    resolution: "Front brake pads worn to metal. Replaced front brake pads and resurfaced discs."
+                    vehicle_data:
+                      make: Volkswagen
+                      model: Golf
+                      year: 2018
+                      engine_type: petrol
+                      mileage: 62400
+                    parts_needed: ["front brake pads x2", "brake disc x2"]
+                    resolution_time_hours: 2.0
+        "400":
+          description: Parametros invalidos
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Error"
+
+components:
+  schemas:
+    Garage:
+      type: object
+      required:
+        - garage_id
+        - name
+        - country
+        - city
+        - rating
+      properties:
+        garage_id:
+          type: string
+          example: GAR-0001
+        name:
+          type: string
+          example: North London Auto Centre
+        country:
+          type: string
+          example: UK
+        city:
+          type: string
+          example: London
+        lat:
+          type: number
+          format: float
+          example: 51.5641
+        long:
+          type: number
+          format: float
+          example: -0.1018
+        supported_brands:
+          type: array
+          items:
+            type: string
+          example: [Volkswagen, Audi]
+        specialisms:
+          type: array
+          items:
+            type: string
+            enum:
+              - brakes
+              - electrical
+              - cooling
+              - engine_management
+              - engine
+              - steering_suspension
+              - transmission
+              - hvac
+              - tyres
+              - emissions
+              - fuel_system
+              - bodywork_accessories
+              - diagnostics
+          example: [brakes, engine_management]
+        certified_ev:
+          type: boolean
+          example: false
+        capacity_per_day:
+          type: integer
+          example: 8
+        serviceable_parts:
+          type: array
+          items:
+            type: string
+          example: [front brake pads, brake disc]
+        num_ramps:
+          type: integer
+          example: 6
+        rating:
+          type: number
+          format: float
+          minimum: 0
+          maximum: 5
+          example: 4.5
+        phone:
+          type: string
+          example: "+44 20 7946 0001"
+
+    GarageList:
+      type: object
+      required:
+        - total
+        - items
+      properties:
+        total:
+          type: integer
+          example: 1
+        items:
+          type: array
+          items:
+            $ref: "#/components/schemas/Garage"
+
+    VehicleData:
+      type: object
+      properties:
+        make:
+          type: string
+          example: Volkswagen
+        model:
+          type: string
+          example: Golf
+        year:
+          type: integer
+          example: 2018
+        engine_type:
+          type: string
+          enum: [petrol, diesel, electric, hybrid]
+          example: petrol
+        mileage:
+          type: integer
+          example: 62400
+
+    Resolution:
+      type: object
+      required:
+        - repair_id
+        - customer_description
+        - fault_category
+        - urgency
+        - resolution
+      properties:
+        repair_id:
+          type: string
+          example: REP-0001
+        customer_description:
+          type: string
+          example: "There's a grinding noise when I press the brakes..."
+        fault_category:
+          type: string
+          enum:
+            - brakes
+            - electrical
+            - cooling
+            - engine_management
+            - engine
+            - steering_suspension
+            - transmission
+            - hvac
+            - tyres
+            - emissions
+            - fuel_system
+            - bodywork_accessories
+          example: brakes
+        urgency:
+          type: string
+          enum:
+            - do-not-drive
+            - drive-to-nearest
+            - book-in
+          example: drive-to-nearest
+        resolution:
+          type: string
+          example: "Front brake pads worn to metal. Replaced front brake pads and resurfaced discs."
+        vehicle_data:
+          $ref: "#/components/schemas/VehicleData"
+        parts_needed:
+          type: array
+          items:
+            type: string
+          example: ["front brake pads x2", "brake disc x2"]
+        resolution_time_hours:
+          type: number
+          format: float
+          example: 2.0
+
+    ResolutionList:
+      type: object
+      required:
+        - total
+        - items
+      properties:
+        total:
+          type: integer
+          example: 1
+        items:
+          type: array
+          items:
+            $ref: "#/components/schemas/Resolution"
+
+    Error:
+      type: object
+      required:
+        - error
+      properties:
+        error:
+          type: string
+          example: "Parametro invalido: min_rating deve ser entre 0 e 5"

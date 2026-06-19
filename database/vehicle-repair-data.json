@@ -1,0 +1,2002 @@
+[
+  {
+    "repair_id": "REP-0001",
+    "customer_description": "There's a grinding noise when I press the brakes, especially at low speed. It started about a week ago and seems to be getting worse.",
+    "fault_category": "brakes",
+    "urgency": "drive-to-nearest",
+    "resolution": "Front brake pads worn to metal. Replaced front brake pads and resurfaced discs on both sides.",
+    "vehicle_data": { "make": "Volkswagen", "model": "Golf", "year": 2018, "engine_type": "petrol", "mileage": 62400, "vin": "WVWZZZ1KZAM123401" },
+    "parts_needed": ["front brake pads x2", "brake disc x2"],
+    "resolution_time_hours": 2.0
+  },
+  {
+    "repair_id": "REP-0002",
+    "customer_description": "My car won't start in the morning. I hear a clicking sound when I turn the key but the engine doesn't turn over.",
+    "fault_category": "electrical",
+    "urgency": "do-not-drive",
+    "resolution": "Battery load test failed. Battery replaced and charging system checked — alternator output within spec.",
+    "vehicle_data": { "make": "Skoda", "model": "Octavia", "year": 2016, "engine_type": "diesel", "mileage": 88100, "vin": "TMBZZZ1Z0GM234502" },
+    "parts_needed": ["12V battery 70Ah"],
+    "resolution_time_hours": 1.0
+  },
+  {
+    "repair_id": "REP-0003",
+    "customer_description": "The temperature gauge is going into the red and I can see steam coming from under the bonnet. I pulled over immediately.",
+    "fault_category": "cooling",
+    "urgency": "do-not-drive",
+    "resolution": "Coolant leak identified at lower radiator hose. Hose replaced, system flushed and refilled with fresh coolant.",
+    "vehicle_data": { "make": "Audi", "model": "A4", "year": 2017, "engine_type": "petrol", "mileage": 74300, "vin": "WAUZZZ8K7HA345603" },
+    "parts_needed": ["lower radiator hose", "coolant 5L"],
+    "resolution_time_hours": 2.5
+  },
+  {
+    "repair_id": "REP-0004",
+    "customer_description": "There's a yellow warning light shaped like an engine on my dashboard. The car seems to be running fine but the light has been on for three days.",
+    "fault_category": "engine_management",
+    "urgency": "book-in",
+    "resolution": "Fault code P0171 — system too lean bank 1. Mass airflow sensor cleaned and intake air leak at vacuum hose repaired.",
+    "vehicle_data": { "make": "Volkswagen", "model": "Passat", "year": 2019, "engine_type": "petrol", "mileage": 41200, "vin": "WVWZZZ3CZKE456704" },
+    "parts_needed": ["vacuum hose 8mm x 300mm"],
+    "resolution_time_hours": 1.5
+  },
+  {
+    "repair_id": "REP-0005",
+    "customer_description": "The car is pulling to the left when I drive on a straight road. I have to hold the steering wheel to one side to keep it straight.",
+    "fault_category": "steering_suspension",
+    "urgency": "book-in",
+    "resolution": "Four-wheel alignment measured and corrected. Front left tyre found underinflated at 18 PSI — inflated to 32 PSI.",
+    "vehicle_data": { "make": "Seat", "model": "Leon", "year": 2020, "engine_type": "petrol", "mileage": 28700, "vin": "VSSZZZ5FZLM567805" },
+    "parts_needed": [],
+    "resolution_time_hours": 1.0
+  },
+  {
+    "repair_id": "REP-0006",
+    "customer_description": "I can smell something burning when I stop after a long drive. It's a bit like hot plastic or rubber.",
+    "fault_category": "brakes",
+    "urgency": "drive-to-nearest",
+    "resolution": "Rear brake caliper seized on driver side causing pad to drag on disc. Caliper replaced and brake fluid flushed.",
+    "vehicle_data": { "make": "BMW", "model": "3 Series", "year": 2015, "engine_type": "diesel", "mileage": 103400, "vin": "WBA3A5G57DNM678906" },
+    "parts_needed": ["rear brake caliper", "brake fluid DOT4 1L"],
+    "resolution_time_hours": 3.0
+  },
+  {
+    "repair_id": "REP-0007",
+    "customer_description": "My air conditioning stopped blowing cold air. It just blows normal temperature air now even when set to the coldest setting.",
+    "fault_category": "hvac",
+    "urgency": "book-in",
+    "resolution": "AC system pressure test showed low refrigerant. UV dye test identified leak at condenser. Condenser replaced and system recharged with R134a.",
+    "vehicle_data": { "make": "Mercedes-Benz", "model": "C-Class", "year": 2018, "engine_type": "petrol", "mileage": 54600, "vin": "WDD2050041R789007" },
+    "parts_needed": ["AC condenser", "R134a refrigerant 500g", "receiver drier"],
+    "resolution_time_hours": 4.0
+  },
+  {
+    "repair_id": "REP-0008",
+    "customer_description": "There's a loud rattling noise from underneath the car when I go over bumps. It sounds like something is loose.",
+    "fault_category": "steering_suspension",
+    "urgency": "book-in",
+    "resolution": "Front anti-roll bar drop links worn — excessive play found on both sides. Both drop links replaced.",
+    "vehicle_data": { "make": "Ford", "model": "Focus", "year": 2017, "engine_type": "petrol", "mileage": 67800, "vin": "WF0DXXGCDDHS890108" },
+    "parts_needed": ["anti-roll bar drop link x2"],
+    "resolution_time_hours": 1.5
+  },
+  {
+    "repair_id": "REP-0009",
+    "customer_description": "The car jerks and stutters when I accelerate from a standstill. It feels like the engine is misfiring.",
+    "fault_category": "engine_management",
+    "urgency": "book-in",
+    "resolution": "Fault codes P0301, P0303 — misfire on cylinders 1 and 3. Spark plugs and ignition coils replaced on all four cylinders.",
+    "vehicle_data": { "make": "Volkswagen", "model": "Golf", "year": 2014, "engine_type": "petrol", "mileage": 91000, "vin": "WVWZZZ1KZEM901209" },
+    "parts_needed": ["spark plug x4", "ignition coil x4"],
+    "resolution_time_hours": 2.0
+  },
+  {
+    "repair_id": "REP-0010",
+    "customer_description": "There's a knocking sound from the engine, especially when I first start it in the morning. It goes away after a minute or two.",
+    "fault_category": "engine",
+    "urgency": "book-in",
+    "resolution": "Oil pressure low due to worn oil pump. Oil pump replaced and full synthetic oil and filter changed.",
+    "vehicle_data": { "make": "Audi", "model": "A3", "year": 2013, "engine_type": "petrol", "mileage": 118700, "vin": "WAUZZZ8P7DA012310" },
+    "parts_needed": ["oil pump", "engine oil 5W-40 5L", "oil filter"],
+    "resolution_time_hours": 5.0
+  },
+  {
+    "repair_id": "REP-0011",
+    "customer_description": "My windscreen wipers are leaving streaks and not clearing the water properly. One of them also squeaks loudly.",
+    "fault_category": "bodywork_accessories",
+    "urgency": "book-in",
+    "resolution": "Both wiper blades worn and split. Replaced front wiper blades with OEM-spec flat blades.",
+    "vehicle_data": { "make": "Skoda", "model": "Fabia", "year": 2019, "engine_type": "petrol", "mileage": 23400, "vin": "TMBZZZ6Y0KM123411" },
+    "parts_needed": ["wiper blade front x2"],
+    "resolution_time_hours": 0.5
+  },
+  {
+    "repair_id": "REP-0012",
+    "customer_description": "The car is really hard to start when the weather is cold. It cranks for a long time before it fires up, sometimes it doesn't start at all.",
+    "fault_category": "electrical",
+    "urgency": "book-in",
+    "resolution": "Glow plugs tested — two failed. All four glow plugs replaced. Battery also tested and replaced as capacity below threshold.",
+    "vehicle_data": { "make": "Volkswagen", "model": "Transporter", "year": 2015, "engine_type": "diesel", "mileage": 134500, "vin": "WV1ZZZ7HZFH234512" },
+    "parts_needed": ["glow plug x4", "12V battery 80Ah"],
+    "resolution_time_hours": 2.5
+  },
+  {
+    "repair_id": "REP-0013",
+    "customer_description": "I noticed a puddle of liquid under my car after parking. It's a slightly oily dark liquid.",
+    "fault_category": "engine",
+    "urgency": "drive-to-nearest",
+    "resolution": "Engine oil leak from cam cover gasket. Cam cover gasket and spark plug tube seals replaced.",
+    "vehicle_data": { "make": "BMW", "model": "1 Series", "year": 2016, "engine_type": "petrol", "mileage": 79200, "vin": "WBA1N71040NM345613" },
+    "parts_needed": ["cam cover gasket", "spark plug tube seal x4"],
+    "resolution_time_hours": 2.0
+  },
+  {
+    "repair_id": "REP-0014",
+    "customer_description": "My headlights seem very dim at night compared to what they used to be. One side might be slightly lower than the other.",
+    "fault_category": "electrical",
+    "urgency": "book-in",
+    "resolution": "Nearside headlight bulb failed. Both headlight bulbs replaced as a pair and beam alignment set on headlight aim tester.",
+    "vehicle_data": { "make": "Seat", "model": "Ibiza", "year": 2018, "engine_type": "petrol", "mileage": 38900, "vin": "VSSZZZ6J0JM456714" },
+    "parts_needed": ["H7 headlight bulb x2"],
+    "resolution_time_hours": 1.0
+  },
+  {
+    "repair_id": "REP-0015",
+    "customer_description": "The gearbox is making a whining noise that gets louder as I accelerate. It changes pitch when I change gear.",
+    "fault_category": "transmission",
+    "urgency": "drive-to-nearest",
+    "resolution": "Gearbox oil drained and found to contain metallic particles. Input shaft bearing worn. Gearbox removed, bearing replaced, oil refilled.",
+    "vehicle_data": { "make": "Volkswagen", "model": "Polo", "year": 2014, "engine_type": "petrol", "mileage": 96300, "vin": "WVWZZZ6RZEM567815" },
+    "parts_needed": ["input shaft bearing", "gearbox oil 75W-90 2L"],
+    "resolution_time_hours": 6.0
+  },
+  {
+    "repair_id": "REP-0016",
+    "customer_description": "There's a vibration through the steering wheel at motorway speeds, roughly between 60 and 80 miles per hour.",
+    "fault_category": "steering_suspension",
+    "urgency": "book-in",
+    "resolution": "Front wheels balanced — both found significantly out of balance. Balance weights added. Tracking also checked and adjusted.",
+    "vehicle_data": { "make": "Ford", "model": "Fiesta", "year": 2019, "engine_type": "petrol", "mileage": 31200, "vin": "WF0DXXGCDJHS678916" },
+    "parts_needed": [],
+    "resolution_time_hours": 1.0
+  },
+  {
+    "repair_id": "REP-0017",
+    "customer_description": "The orange battery warning light came on while I was driving on the motorway. The car is still running but I'm worried.",
+    "fault_category": "electrical",
+    "urgency": "drive-to-nearest",
+    "resolution": "Alternator output tested — charging voltage only 11.8V, below minimum 13.5V spec. Alternator replaced.",
+    "vehicle_data": { "make": "Audi", "model": "A6", "year": 2016, "engine_type": "diesel", "mileage": 112600, "vin": "WAUZZZ4G7GN789017" },
+    "parts_needed": ["alternator", "auxiliary drive belt"],
+    "resolution_time_hours": 3.5
+  },
+  {
+    "repair_id": "REP-0018",
+    "customer_description": "My car failed its MOT. The tester said something about emissions being too high and there was an advisory on the tyres.",
+    "fault_category": "emissions",
+    "urgency": "book-in",
+    "resolution": "EGR valve carbon-fouled causing high NOx. EGR valve cleaned and DPF regeneration cycle performed. Two tyres below 1.6mm tread depth replaced.",
+    "vehicle_data": { "make": "Skoda", "model": "Superb", "year": 2015, "engine_type": "diesel", "mileage": 107800, "vin": "TMBZZZ3V0FM890118" },
+    "parts_needed": ["tyre 205/55 R16 x2"],
+    "resolution_time_hours": 4.0
+  },
+  {
+    "repair_id": "REP-0019",
+    "customer_description": "There's a loud pop and the car dropped to one side. I think I might have a flat tyre but I'm not sure.",
+    "fault_category": "tyres",
+    "urgency": "do-not-drive",
+    "resolution": "Nearside rear tyre suffered blowout — sidewall failure. Tyre replaced with matching spec and spare returned to boot.",
+    "vehicle_data": { "make": "Mercedes-Benz", "model": "E-Class", "year": 2020, "engine_type": "diesel", "mileage": 47300, "vin": "WDD2130421A901219" },
+    "parts_needed": ["tyre 225/55 R17"],
+    "resolution_time_hours": 1.0
+  },
+  {
+    "repair_id": "REP-0020",
+    "customer_description": "The diesel particulate filter warning light is on. I mainly do short journeys around town and don't really do motorway driving.",
+    "fault_category": "emissions",
+    "urgency": "book-in",
+    "resolution": "DPF over 85% blocked due to short-journey use. Forced active regeneration performed using diagnostic tool. Customer advised on driving habits.",
+    "vehicle_data": { "make": "Volkswagen", "model": "Tiguan", "year": 2017, "engine_type": "diesel", "mileage": 58400, "vin": "WVGZZZ5NZJM012320" },
+    "parts_needed": [],
+    "resolution_time_hours": 1.5
+  },
+  {
+    "repair_id": "REP-0021",
+    "customer_description": "The central locking stopped working on the driver's door. I have to use the key manually and the other doors still work fine.",
+    "fault_category": "electrical",
+    "urgency": "book-in",
+    "resolution": "Driver door lock actuator motor failed. Actuator replaced and door locking module recoded.",
+    "vehicle_data": { "make": "Volkswagen", "model": "Golf", "year": 2016, "engine_type": "petrol", "mileage": 69100, "vin": "WVWZZZ1KZGM123421" },
+    "parts_needed": ["door lock actuator"],
+    "resolution_time_hours": 1.5
+  },
+  {
+    "repair_id": "REP-0022",
+    "customer_description": "The car feels like it's bouncing a lot more than usual over bumps. It doesn't feel as controlled as it used to.",
+    "fault_category": "steering_suspension",
+    "urgency": "book-in",
+    "resolution": "Both front shock absorbers leaking and worn. Replaced front shock absorber pair and top mounts.",
+    "vehicle_data": { "make": "BMW", "model": "5 Series", "year": 2014, "engine_type": "diesel", "mileage": 129800, "vin": "WBA5A7C54ED234522" },
+    "parts_needed": ["shock absorber front x2", "top mount x2"],
+    "resolution_time_hours": 4.0
+  },
+  {
+    "repair_id": "REP-0023",
+    "customer_description": "I can hear a hissing noise from the engine when I accelerate. It's quite a high-pitched sound.",
+    "fault_category": "engine",
+    "urgency": "drive-to-nearest",
+    "resolution": "Intercooler hose split on turbo outlet side. Hose replaced and boost pressure verified at 1.2 bar under load.",
+    "vehicle_data": { "make": "Audi", "model": "S3", "year": 2018, "engine_type": "petrol", "mileage": 52100, "vin": "WAUZZZ8V7JA345623" },
+    "parts_needed": ["intercooler hose"],
+    "resolution_time_hours": 1.5
+  },
+  {
+    "repair_id": "REP-0024",
+    "customer_description": "The electric windows on the passenger side stopped working. The driver side windows are fine.",
+    "fault_category": "electrical",
+    "urgency": "book-in",
+    "resolution": "Passenger door window regulator motor failed. Motor and regulator assembly replaced.",
+    "vehicle_data": { "make": "Seat", "model": "Ateca", "year": 2019, "engine_type": "diesel", "mileage": 44700, "vin": "VSSZZZ5FZ KM456724" },
+    "parts_needed": ["window regulator motor assembly"],
+    "resolution_time_hours": 2.0
+  },
+  {
+    "repair_id": "REP-0025",
+    "customer_description": "There's a squealing noise when I turn the steering wheel at low speed, like in a car park. It goes away at higher speeds.",
+    "fault_category": "steering_suspension",
+    "urgency": "book-in",
+    "resolution": "Power steering fluid low and contaminated. System flushed and refilled. Minor leak found at pump seal — seal replaced.",
+    "vehicle_data": { "make": "Skoda", "model": "Kodiaq", "year": 2018, "engine_type": "petrol", "mileage": 61300, "vin": "TMBJJ7NS0JM567825" },
+    "parts_needed": ["power steering fluid 1L", "pump shaft seal"],
+    "resolution_time_hours": 2.0
+  },
+  {
+    "repair_id": "REP-0026",
+    "customer_description": "The car won't go into reverse. All the forward gears are fine but when I try to select reverse it grinds.",
+    "fault_category": "transmission",
+    "urgency": "book-in",
+    "resolution": "Reverse gear synchromesh worn. Gearbox removed and disassembled — reverse synchro ring and hub replaced.",
+    "vehicle_data": { "make": "Volkswagen", "model": "Caddy", "year": 2014, "engine_type": "diesel", "mileage": 143200, "vin": "WV2ZZZ2KZEM678926" },
+    "parts_needed": ["reverse synchro ring", "reverse hub sleeve", "gearbox oil 75W-90 2L"],
+    "resolution_time_hours": 8.0
+  },
+  {
+    "repair_id": "REP-0027",
+    "customer_description": "There's a strong smell of petrol inside the car, especially when I first start the engine.",
+    "fault_category": "fuel_system",
+    "urgency": "do-not-drive",
+    "resolution": "Fuel injector seal on cylinder 2 leaking. All four injector return seals replaced. Smoke test confirmed no further leaks.",
+    "vehicle_data": { "make": "Audi", "model": "A5", "year": 2016, "engine_type": "petrol", "mileage": 83700, "vin": "WAUZZZ8T7GA790027" },
+    "parts_needed": ["injector return seal x4"],
+    "resolution_time_hours": 2.5
+  },
+  {
+    "repair_id": "REP-0028",
+    "customer_description": "The handbrake doesn't seem to be holding the car on a hill. I have to pull it up much further than before.",
+    "fault_category": "brakes",
+    "urgency": "book-in",
+    "resolution": "Rear handbrake cables stretched. Both cables replaced and handbrake adjusted to factory specification.",
+    "vehicle_data": { "make": "Ford", "model": "Focus", "year": 2015, "engine_type": "petrol", "mileage": 87600, "vin": "WF0DXXGCDFHS801128" },
+    "parts_needed": ["handbrake cable x2"],
+    "resolution_time_hours": 2.0
+  },
+  {
+    "repair_id": "REP-0029",
+    "customer_description": "The heater only blows cold air. Even on the highest temperature setting I just get cold air out of the vents.",
+    "fault_category": "hvac",
+    "urgency": "book-in",
+    "resolution": "Heater matrix partially blocked. Matrix flushed — flow restored. Coolant thermostat also replaced as it was opening too early.",
+    "vehicle_data": { "make": "Mercedes-Benz", "model": "A-Class", "year": 2017, "engine_type": "petrol", "mileage": 66400, "vin": "WDD1770031J912229" },
+    "parts_needed": ["thermostat", "coolant 1L"],
+    "resolution_time_hours": 3.5
+  },
+  {
+    "repair_id": "REP-0030",
+    "customer_description": "The ABS warning light came on after I had to do an emergency stop. The brakes still seem to work but the light stays on.",
+    "fault_category": "brakes",
+    "urgency": "book-in",
+    "resolution": "Fault code C0035 — front right wheel speed sensor signal implausible. Sensor replaced and ABS system tested over 10 stops.",
+    "vehicle_data": { "make": "BMW", "model": "X3", "year": 2019, "engine_type": "diesel", "mileage": 49200, "vin": "WBA8Y91040NM023330" },
+    "parts_needed": ["wheel speed sensor front right"],
+    "resolution_time_hours": 1.5
+  },
+  {
+    "repair_id": "REP-0031",
+    "customer_description": "My car is using a lot more fuel than it used to. I used to get much further on a full tank.",
+    "fault_category": "engine_management",
+    "urgency": "book-in",
+    "resolution": "Fault code P0172 — system rich bank 1. Oxygen sensor pre-catalyst reading fixed value. Lambda sensor replaced and fuel trims reset.",
+    "vehicle_data": { "make": "Volkswagen", "model": "Polo", "year": 2017, "engine_type": "petrol", "mileage": 54300, "vin": "WVWZZZ6RZHM134431" },
+    "parts_needed": ["upstream lambda sensor"],
+    "resolution_time_hours": 1.5
+  },
+  {
+    "repair_id": "REP-0032",
+    "customer_description": "There's a clunking noise from the front of the car when I go over speed bumps or potholes.",
+    "fault_category": "steering_suspension",
+    "urgency": "book-in",
+    "resolution": "Front lower wishbone bushes worn on both sides — visible cracking and play. Both wishbone front lower bushes replaced and alignment reset.",
+    "vehicle_data": { "make": "Skoda", "model": "Octavia", "year": 2016, "engine_type": "diesel", "mileage": 98700, "vin": "TMBZZZ1Z0GM245532" },
+    "parts_needed": ["wishbone bush front lower x2"],
+    "resolution_time_hours": 3.0
+  },
+  {
+    "repair_id": "REP-0033",
+    "customer_description": "The car overheated and I saw a warning light. I pulled over and let it cool down. There was no visible steam.",
+    "fault_category": "cooling",
+    "urgency": "do-not-drive",
+    "resolution": "Coolant expansion tank cap failed — not holding pressure. Cap replaced and system pressure tested. No other leaks found.",
+    "vehicle_data": { "make": "Seat", "model": "Alhambra", "year": 2015, "engine_type": "diesel", "mileage": 119300, "vin": "VSSZZZ7N0FM356633" },
+    "parts_needed": ["coolant expansion tank cap"],
+    "resolution_time_hours": 1.0
+  },
+  {
+    "repair_id": "REP-0034",
+    "customer_description": "The clutch feels very high — I have to lift my foot almost all the way up before it bites. It also feels spongy.",
+    "fault_category": "transmission",
+    "urgency": "book-in",
+    "resolution": "Clutch master cylinder seal worn causing fluid bypass. Master cylinder replaced and hydraulic clutch system bled.",
+    "vehicle_data": { "make": "Ford", "model": "Mondeo", "year": 2016, "engine_type": "diesel", "mileage": 104600, "vin": "WF0EXXGCEFHS467734" },
+    "parts_needed": ["clutch master cylinder", "brake/clutch fluid DOT4 0.5L"],
+    "resolution_time_hours": 2.5
+  },
+  {
+    "repair_id": "REP-0035",
+    "customer_description": "The car judders when I pull away from a standstill. It's particularly bad on a hill start.",
+    "fault_category": "transmission",
+    "urgency": "book-in",
+    "resolution": "Clutch friction plate worn and glazed. Full clutch kit replaced including pressure plate, friction disc, and release bearing.",
+    "vehicle_data": { "make": "Volkswagen", "model": "Golf", "year": 2013, "engine_type": "diesel", "mileage": 128900, "vin": "WVWZZZ1KZDM578835" },
+    "parts_needed": ["clutch kit (pressure plate, friction disc, release bearing)"],
+    "resolution_time_hours": 5.0
+  },
+  {
+    "repair_id": "REP-0036",
+    "customer_description": "I can hear a continuous humming or droning sound that gets louder as I go faster. It's coming from the rear of the car.",
+    "fault_category": "steering_suspension",
+    "urgency": "book-in",
+    "resolution": "Rear left wheel bearing worn — audible rumble confirmed by lifting car and rotating by hand. Bearing replaced.",
+    "vehicle_data": { "make": "Audi", "model": "Q5", "year": 2017, "engine_type": "diesel", "mileage": 87400, "vin": "WAUZZZ8R7HA689936" },
+    "parts_needed": ["rear wheel bearing left"],
+    "resolution_time_hours": 3.0
+  },
+  {
+    "repair_id": "REP-0037",
+    "customer_description": "The boot lid won't open using the button or the key fob. I can't get into the boot at all.",
+    "fault_category": "bodywork_accessories",
+    "urgency": "book-in",
+    "resolution": "Boot lock actuator motor failed. Actuator replaced and boot release function tested on all inputs.",
+    "vehicle_data": { "make": "Skoda", "model": "Superb", "year": 2018, "engine_type": "diesel", "mileage": 73200, "vin": "TMBZZZ3V0JM790037" },
+    "parts_needed": ["boot lock actuator"],
+    "resolution_time_hours": 1.5
+  },
+  {
+    "repair_id": "REP-0038",
+    "customer_description": "The car is leaking a clear-ish liquid near the front right wheel. It doesn't seem like oil.",
+    "fault_category": "brakes",
+    "urgency": "do-not-drive",
+    "resolution": "Brake fluid leaking from front right brake caliper bleed nipple — nipple cracked. Nipple replaced and system bled. Brake function tested.",
+    "vehicle_data": { "make": "BMW", "model": "2 Series", "year": 2019, "engine_type": "petrol", "mileage": 36700, "vin": "WBA2J7102LNM801138" },
+    "parts_needed": ["bleed nipple x1", "brake fluid DOT4 0.5L"],
+    "resolution_time_hours": 1.5
+  },
+  {
+    "repair_id": "REP-0039",
+    "customer_description": "My car keeps cutting out when I slow down to stop at traffic lights. It always restarts fine.",
+    "fault_category": "engine_management",
+    "urgency": "book-in",
+    "resolution": "Idle control valve stuck open — erratic idle readings on diagnostic. Valve cleaned and recalibrated. Throttle body also cleaned.",
+    "vehicle_data": { "make": "Volkswagen", "model": "Jetta", "year": 2015, "engine_type": "petrol", "mileage": 83100, "vin": "WVWZZZ16ZFM912239" },
+    "parts_needed": [],
+    "resolution_time_hours": 1.5
+  },
+  {
+    "repair_id": "REP-0040",
+    "customer_description": "There's a ticking or tapping sound from the top of the engine. It's worse when the engine is cold and settles down once warm.",
+    "fault_category": "engine",
+    "urgency": "book-in",
+    "resolution": "Hydraulic tappet (lifter) on cylinder 1 collapsed due to oil sludge. Valve cover removed, tappet replaced, oil and filter changed with flush treatment.",
+    "vehicle_data": { "make": "Audi", "model": "A4", "year": 2014, "engine_type": "petrol", "mileage": 109400, "vin": "WAUZZZ8K7EA023440" },
+    "parts_needed": ["hydraulic tappet", "engine oil 5W-40 5L", "oil filter", "engine flush"],
+    "resolution_time_hours": 4.0
+  },
+  {
+    "repair_id": "REP-0041",
+    "customer_description": "The steering feels loose and I notice the car wanders slightly on the motorway. I have to make small corrections constantly.",
+    "fault_category": "steering_suspension",
+    "urgency": "book-in",
+    "resolution": "Steering rack inner tie rod ends worn on both sides with detectable play. Both inner tie rods replaced and four-wheel alignment performed.",
+    "vehicle_data": { "make": "Volkswagen", "model": "Passat", "year": 2015, "engine_type": "diesel", "mileage": 121600, "vin": "WVWZZZ3CZFM134541" },
+    "parts_needed": ["inner tie rod x2"],
+    "resolution_time_hours": 3.5
+  },
+  {
+    "repair_id": "REP-0042",
+    "customer_description": "The car has started blowing white smoke from the exhaust, especially when I first start it up.",
+    "fault_category": "engine",
+    "urgency": "drive-to-nearest",
+    "resolution": "Cylinder head gasket failure confirmed by combustion gas test on coolant. Cylinder head removed, skimmed, and new head gasket fitted. Coolant system flushed.",
+    "vehicle_data": { "make": "Ford", "model": "Focus", "year": 2013, "engine_type": "petrol", "mileage": 118900, "vin": "WF0DXXGCDDHS245642" },
+    "parts_needed": ["head gasket set", "coolant 5L", "head bolts x10"],
+    "resolution_time_hours": 9.0
+  },
+  {
+    "repair_id": "REP-0043",
+    "customer_description": "My sat nav and radio screen has gone blank. Everything else in the car is working fine.",
+    "fault_category": "electrical",
+    "urgency": "book-in",
+    "resolution": "Infotainment unit software corrupted. Factory software reflash performed via diagnostic interface. Unit function fully restored.",
+    "vehicle_data": { "make": "Skoda", "model": "Karoq", "year": 2020, "engine_type": "petrol", "mileage": 18600, "vin": "TMBJJ7NU0LM356743" },
+    "parts_needed": [],
+    "resolution_time_hours": 1.5
+  },
+  {
+    "repair_id": "REP-0044",
+    "customer_description": "There's a constant squeaking from the front suspension when driving slowly. It sounds like something rubber is rubbing.",
+    "fault_category": "steering_suspension",
+    "urgency": "book-in",
+    "resolution": "Front strut top bearings worn and dry. Both strut top mounts and bearings replaced.",
+    "vehicle_data": { "make": "Seat", "model": "Leon", "year": 2017, "engine_type": "petrol", "mileage": 72400, "vin": "VSSZZZ5FZ HM467844" },
+    "parts_needed": ["strut top mount x2", "strut bearing x2"],
+    "resolution_time_hours": 3.0
+  },
+  {
+    "repair_id": "REP-0045",
+    "customer_description": "The ESP and traction control warning lights are on. The car seems to be sliding a bit on wet roads.",
+    "fault_category": "electrical",
+    "urgency": "book-in",
+    "resolution": "Fault code C0040 — steering angle sensor not calibrated after previous tyre change. Sensor recalibrated and ESP system tested.",
+    "vehicle_data": { "make": "Mercedes-Benz", "model": "GLC", "year": 2019, "engine_type": "diesel", "mileage": 43100, "vin": "WDC2539041F578945" },
+    "parts_needed": [],
+    "resolution_time_hours": 1.0
+  },
+  {
+    "repair_id": "REP-0046",
+    "customer_description": "There's a crunching noise when I turn the steering wheel to full lock, like when parking.",
+    "fault_category": "steering_suspension",
+    "urgency": "book-in",
+    "resolution": "Front nearside CV joint worn — gaiter split and grease lost. Driveshaft replaced as complete unit.",
+    "vehicle_data": { "make": "Volkswagen", "model": "Golf", "year": 2016, "engine_type": "petrol", "mileage": 82400, "vin": "WVWZZZ1KZGM690046" },
+    "parts_needed": ["driveshaft front left"],
+    "resolution_time_hours": 2.5
+  },
+  {
+    "repair_id": "REP-0047",
+    "customer_description": "The fuel gauge seems to be stuck or inaccurate. It says I have half a tank but I ran out of fuel on the road.",
+    "fault_category": "fuel_system",
+    "urgency": "book-in",
+    "resolution": "Fuel level sender unit in tank faulty — resistance reading static. Sender unit replaced and fuel gauge calibrated.",
+    "vehicle_data": { "make": "Audi", "model": "A3", "year": 2015, "engine_type": "diesel", "mileage": 94700, "vin": "WAUZZZ8P7FA801247" },
+    "parts_needed": ["fuel level sender unit"],
+    "resolution_time_hours": 2.5
+  },
+  {
+    "repair_id": "REP-0048",
+    "customer_description": "My car makes a clunking noise only when braking. It sounds like something is loose at the front.",
+    "fault_category": "brakes",
+    "urgency": "drive-to-nearest",
+    "resolution": "Front offside brake caliper sliding pins seized causing caliper to move under braking. Pins cleaned, lubricated, and caliper guide bolts torqued to spec.",
+    "vehicle_data": { "make": "BMW", "model": "3 Series", "year": 2017, "engine_type": "petrol", "mileage": 67800, "vin": "WBA8A9C57HD912348" },
+    "parts_needed": ["caliper slide pin kit"],
+    "resolution_time_hours": 1.5
+  },
+  {
+    "repair_id": "REP-0049",
+    "customer_description": "The engine is running rough and the car is shaking at idle. It smooths out when I accelerate.",
+    "fault_category": "engine_management",
+    "urgency": "book-in",
+    "resolution": "Fault code P0300 — random/multiple cylinder misfire. Fuel injector on cylinder 4 coked and not opening cleanly. Injector replaced and fuel system cleaned.",
+    "vehicle_data": { "make": "Volkswagen", "model": "Golf", "year": 2015, "engine_type": "diesel", "mileage": 97600, "vin": "WVWZZZ1KZFM023449" },
+    "parts_needed": ["fuel injector", "injector return pipe"],
+    "resolution_time_hours": 3.0
+  },
+  {
+    "repair_id": "REP-0050",
+    "customer_description": "The car starts making a whirring noise when the engine is warm. It sounds like it's coming from the front of the engine.",
+    "fault_category": "engine",
+    "urgency": "book-in",
+    "resolution": "Water pump bearing worn — noise confirmed by stethoscope. Water pump replaced along with timing belt as a precaution given mileage.",
+    "vehicle_data": { "make": "Skoda", "model": "Octavia", "year": 2014, "engine_type": "petrol", "mileage": 116300, "vin": "TMBZZZ1Z0EM134550" },
+    "parts_needed": ["water pump", "timing belt kit"],
+    "resolution_time_hours": 5.0
+  },
+  {
+    "repair_id": "REP-0051",
+    "customer_description": "My electric handbrake warning light is flashing and the handbrake is stuck on. The car will not move.",
+    "fault_category": "brakes",
+    "urgency": "do-not-drive",
+    "resolution": "Electric parking brake actuator motor jammed. Actuator module replaced and EPB system calibrated via diagnostic tool.",
+    "vehicle_data": { "make": "Audi", "model": "Q7", "year": 2018, "engine_type": "diesel", "mileage": 61200, "vin": "WAUZZZ4M7JD245651" },
+    "parts_needed": ["EPB actuator motor"],
+    "resolution_time_hours": 2.5
+  },
+  {
+    "repair_id": "REP-0052",
+    "customer_description": "The car pulls sharply to the left when I brake hard. It feels unsafe.",
+    "fault_category": "brakes",
+    "urgency": "drive-to-nearest",
+    "resolution": "Front left brake disc heavily corroded with lipped edge causing uneven pad contact. Both front discs and pads replaced. Brake balance tested.",
+    "vehicle_data": { "make": "Ford", "model": "Kuga", "year": 2016, "engine_type": "diesel", "mileage": 88400, "vin": "WF0DXXGCDFHS356752" },
+    "parts_needed": ["front brake disc x2", "front brake pad set"],
+    "resolution_time_hours": 2.5
+  },
+  {
+    "repair_id": "REP-0053",
+    "customer_description": "There's blue smoke coming out of my exhaust when I accelerate hard from low speed.",
+    "fault_category": "engine",
+    "urgency": "drive-to-nearest",
+    "resolution": "Turbocharger oil seal failure allowing oil into intake tract. Turbocharger replaced and oil system checked.",
+    "vehicle_data": { "make": "Volkswagen", "model": "Tiguan", "year": 2015, "engine_type": "diesel", "mileage": 113800, "vin": "WVGZZZ5NZFM467853" },
+    "parts_needed": ["turbocharger", "turbo oil feed pipe", "engine oil 5W-30 5L", "oil filter"],
+    "resolution_time_hours": 6.0
+  },
+  {
+    "repair_id": "REP-0054",
+    "customer_description": "The passenger airbag warning light is on. I didn't have an accident.",
+    "fault_category": "electrical",
+    "urgency": "book-in",
+    "resolution": "Fault code B0101 — passenger airbag squib circuit open. Connector under passenger seat corroded due to water ingress. Connector replaced and dried.",
+    "vehicle_data": { "make": "Mercedes-Benz", "model": "C-Class", "year": 2016, "engine_type": "petrol", "mileage": 72800, "vin": "WDD2050041G578954" },
+    "parts_needed": ["wiring connector repair kit"],
+    "resolution_time_hours": 2.0
+  },
+  {
+    "repair_id": "REP-0055",
+    "customer_description": "The car is very difficult to steer. The steering is incredibly heavy compared to normal.",
+    "fault_category": "steering_suspension",
+    "urgency": "drive-to-nearest",
+    "resolution": "Electric power steering motor failed — no assistance output. EPS motor and column assembly replaced and recalibrated.",
+    "vehicle_data": { "make": "Skoda", "model": "Fabia", "year": 2018, "engine_type": "petrol", "mileage": 41700, "vin": "TMBZZZ6Y0JM690055" },
+    "parts_needed": ["EPS motor assembly"],
+    "resolution_time_hours": 3.5
+  },
+  {
+    "repair_id": "REP-0056",
+    "customer_description": "My automatic gearbox is jerking between gears. Sometimes it clunks when it changes from second to third.",
+    "fault_category": "transmission",
+    "urgency": "book-in",
+    "resolution": "DSG gearbox service overdue by 20,000km. Mechatronic unit cleaned, DSG oil and filter replaced, and gearbox adaptation reset.",
+    "vehicle_data": { "make": "Volkswagen", "model": "Passat", "year": 2016, "engine_type": "diesel", "mileage": 102400, "vin": "WVWZZZ3CZGM801256" },
+    "parts_needed": ["DSG filter", "DSG oil 6L"],
+    "resolution_time_hours": 2.5
+  },
+  {
+    "repair_id": "REP-0057",
+    "customer_description": "One of my rear lights is out. I noticed it when another driver flashed me from behind at night.",
+    "fault_category": "electrical",
+    "urgency": "book-in",
+    "resolution": "Offside rear brake light bulb blown. Bulb replaced and all rear light functions tested.",
+    "vehicle_data": { "make": "Seat", "model": "Ibiza", "year": 2017, "engine_type": "petrol", "mileage": 47300, "vin": "VSSZZZ6J0HM912357" },
+    "parts_needed": ["P21W brake light bulb"],
+    "resolution_time_hours": 0.5
+  },
+  {
+    "repair_id": "REP-0058",
+    "customer_description": "The engine warning light came on and the car has gone into limp mode. It won't accelerate above 40 mph.",
+    "fault_category": "engine_management",
+    "urgency": "drive-to-nearest",
+    "resolution": "Fault code P0299 — turbocharger underboost. Variable geometry actuator on turbo sticking due to carbon build-up. VNT actuator cleaned and calibrated. Boost pressure confirmed in spec.",
+    "vehicle_data": { "make": "Audi", "model": "A6", "year": 2016, "engine_type": "diesel", "mileage": 118900, "vin": "WAUZZZ4G7GN023458" },
+    "parts_needed": [],
+    "resolution_time_hours": 2.0
+  },
+  {
+    "repair_id": "REP-0059",
+    "customer_description": "There's a knocking noise from under the car when I drive over rough roads. It sounds hollow.",
+    "fault_category": "exhaust",
+    "urgency": "book-in",
+    "resolution": "Exhaust centre section rubber mounting bracket broken. Exhaust dropping and striking underfloor. Mounting bracket replaced.",
+    "vehicle_data": { "make": "Ford", "model": "Fiesta", "year": 2016, "engine_type": "petrol", "mileage": 68400, "vin": "WF0DXXGCDFHS134559" },
+    "parts_needed": ["exhaust rubber mount"],
+    "resolution_time_hours": 1.0
+  },
+  {
+    "repair_id": "REP-0060",
+    "customer_description": "The coolant warning light came on. I checked and the coolant reservoir looks empty.",
+    "fault_category": "cooling",
+    "urgency": "do-not-drive",
+    "resolution": "Coolant leak traced to cracked plastic thermostat housing. Housing replaced and system pressure tested and refilled.",
+    "vehicle_data": { "make": "BMW", "model": "5 Series", "year": 2015, "engine_type": "petrol", "mileage": 124600, "vin": "WBA5A7C54FD245660" },
+    "parts_needed": ["thermostat housing", "thermostat", "coolant 3L"],
+    "resolution_time_hours": 3.0
+  },
+  {
+    "repair_id": "REP-0061",
+    "customer_description": "The brakes feel soft and spongy. I have to push the pedal much further down than usual.",
+    "fault_category": "brakes",
+    "urgency": "do-not-drive",
+    "resolution": "Air in brake hydraulic system. Full brake system bled at all four calipers. Brake master cylinder cup seal also found weeping — master cylinder replaced.",
+    "vehicle_data": { "make": "Volkswagen", "model": "Golf", "year": 2017, "engine_type": "petrol", "mileage": 57800, "vin": "WVWZZZ1KZHM356761" },
+    "parts_needed": ["brake master cylinder", "brake fluid DOT4 1L"],
+    "resolution_time_hours": 2.5
+  },
+  {
+    "repair_id": "REP-0062",
+    "customer_description": "The car is losing power gradually over a long drive. After about an hour it feels sluggish and underpowered.",
+    "fault_category": "fuel_system",
+    "urgency": "book-in",
+    "resolution": "Fuel filter partially blocked causing fuel starvation under sustained load. Fuel filter replaced and fuel pressure tested at 3.8 bar.",
+    "vehicle_data": { "make": "Skoda", "model": "Octavia", "year": 2015, "engine_type": "diesel", "mileage": 107600, "vin": "TMBZZZ1Z0FM467862" },
+    "parts_needed": ["fuel filter"],
+    "resolution_time_hours": 1.5
+  },
+  {
+    "repair_id": "REP-0063",
+    "customer_description": "My car makes a creaking sound from the driver's seat area when I go around corners.",
+    "fault_category": "bodywork_accessories",
+    "urgency": "book-in",
+    "resolution": "Driver seat side bolster creak traced to seat rail adjustment lever spring dislodged. Spring reseated and seat mounts torqued.",
+    "vehicle_data": { "make": "Audi", "model": "A4", "year": 2019, "engine_type": "petrol", "mileage": 32100, "vin": "WAUZZZ8K7KA578963" },
+    "parts_needed": [],
+    "resolution_time_hours": 1.0
+  },
+  {
+    "repair_id": "REP-0064",
+    "customer_description": "The car smells of burning when the heater is on. It's like a musty or electrical burning smell.",
+    "fault_category": "hvac",
+    "urgency": "book-in",
+    "resolution": "Pollen filter severely clogged causing blower motor to overheat. Filter replaced and blower motor current draw checked within spec.",
+    "vehicle_data": { "make": "Mercedes-Benz", "model": "B-Class", "year": 2018, "engine_type": "petrol", "mileage": 49700, "vin": "WDD2462031J690064" },
+    "parts_needed": ["cabin pollen filter"],
+    "resolution_time_hours": 0.5
+  },
+  {
+    "repair_id": "REP-0065",
+    "customer_description": "The sunroof is leaking water when it rains. The headlining is getting damp.",
+    "fault_category": "bodywork_accessories",
+    "urgency": "book-in",
+    "resolution": "Sunroof drainage channels blocked with debris causing water overflow into cabin. All four drain tubes cleared and flow tested.",
+    "vehicle_data": { "make": "BMW", "model": "4 Series", "year": 2018, "engine_type": "petrol", "mileage": 44200, "vin": "WBA4A9C57JG801165" },
+    "parts_needed": [],
+    "resolution_time_hours": 1.5
+  },
+  {
+    "repair_id": "REP-0066",
+    "customer_description": "The car is misfiring badly and the engine management light is flashing. There's a strong smell of unburned fuel.",
+    "fault_category": "engine_management",
+    "urgency": "do-not-drive",
+    "resolution": "Fault codes P0302, P0304 — misfires on cylinders 2 and 4. Both ignition coils failed simultaneously. All four coils replaced as a set.",
+    "vehicle_data": { "make": "Seat", "model": "Cupra", "year": 2019, "engine_type": "petrol", "mileage": 38900, "vin": "VSSZZZ5F0KM912366" },
+    "parts_needed": ["ignition coil x4"],
+    "resolution_time_hours": 2.0
+  },
+  {
+    "repair_id": "REP-0067",
+    "customer_description": "There's a really loud rattling from the exhaust when I start the car from cold. It goes away after a minute.",
+    "fault_category": "exhaust",
+    "urgency": "book-in",
+    "resolution": "Catalytic converter heat shield loose and vibrating against body. Shield re-secured with new clamp bolts.",
+    "vehicle_data": { "make": "Volkswagen", "model": "Polo", "year": 2019, "engine_type": "petrol", "mileage": 27400, "vin": "WVWZZZ6RZKM023467" },
+    "parts_needed": ["heat shield clamp bolt x2"],
+    "resolution_time_hours": 0.5
+  },
+  {
+    "repair_id": "REP-0068",
+    "customer_description": "The car feels like it's pulling to one side when I'm coasting and I haven't touched the brakes.",
+    "fault_category": "tyres",
+    "urgency": "book-in",
+    "resolution": "Nearside front tyre found with internal structural damage — bulge on sidewall. Tyre replaced. Wheel alignment confirmed correct.",
+    "vehicle_data": { "make": "Ford", "model": "Focus", "year": 2018, "engine_type": "petrol", "mileage": 53700, "vin": "WF0DXXGCDJHS134568" },
+    "parts_needed": ["tyre 205/55 R16"],
+    "resolution_time_hours": 1.0
+  },
+  {
+    "repair_id": "REP-0069",
+    "customer_description": "My car door won't open from the outside. I have to open it from the inside.",
+    "fault_category": "bodywork_accessories",
+    "urgency": "book-in",
+    "resolution": "Exterior door handle linkage rod detached from lock barrel. Rod reattached and handle operation confirmed.",
+    "vehicle_data": { "make": "Skoda", "model": "Rapid", "year": 2016, "engine_type": "petrol", "mileage": 62800, "vin": "TMBZZZ7N0GM245669" },
+    "parts_needed": [],
+    "resolution_time_hours": 1.0
+  },
+  {
+    "repair_id": "REP-0070",
+    "customer_description": "The car struggles to pull away in first gear and stalls if I'm not very careful with the accelerator.",
+    "fault_category": "engine_management",
+    "urgency": "book-in",
+    "resolution": "Throttle position sensor reading erratic at low throttle openings. Sensor replaced and throttle body calibrated.",
+    "vehicle_data": { "make": "Audi", "model": "A1", "year": 2015, "engine_type": "petrol", "mileage": 74300, "vin": "WAUZZZ8X7FA356770" },
+    "parts_needed": ["throttle position sensor"],
+    "resolution_time_hours": 1.5
+  },
+  {
+    "repair_id": "REP-0071",
+    "customer_description": "There's a loud screech from under the bonnet when I first start the engine in the morning, then it stops.",
+    "fault_category": "engine",
+    "urgency": "book-in",
+    "resolution": "Auxiliary drive belt glazed and slipping on cold start. Belt and belt tensioner replaced.",
+    "vehicle_data": { "make": "Volkswagen", "model": "Touareg", "year": 2016, "engine_type": "diesel", "mileage": 98700, "vin": "WVGZZZ7PZGM467871" },
+    "parts_needed": ["auxiliary drive belt", "belt tensioner"],
+    "resolution_time_hours": 1.5
+  },
+  {
+    "repair_id": "REP-0072",
+    "customer_description": "The car won't charge my phone anymore on the USB port. The port has stopped working.",
+    "fault_category": "electrical",
+    "urgency": "book-in",
+    "resolution": "USB charge port fuse blown in dashboard fuse box. Fuse replaced. Port tested with multiple devices.",
+    "vehicle_data": { "make": "Seat", "model": "Arona", "year": 2020, "engine_type": "petrol", "mileage": 16700, "vin": "VSSZZZ6FZ LM578972" },
+    "parts_needed": ["10A mini blade fuse x2"],
+    "resolution_time_hours": 0.5
+  },
+  {
+    "repair_id": "REP-0073",
+    "customer_description": "The car is very smoky at startup and uses a lot of oil. I have to top it up every few weeks.",
+    "fault_category": "engine",
+    "urgency": "book-in",
+    "resolution": "Valve stem seals worn on all cylinders. Cylinder head removed and all valve stem seals replaced. Valve clearances also checked.",
+    "vehicle_data": { "make": "BMW", "model": "3 Series", "year": 2012, "engine_type": "petrol", "mileage": 152300, "vin": "WBA3A5G52CNM690073" },
+    "parts_needed": ["valve stem seal set", "cylinder head gasket", "engine oil 5W-40 5L"],
+    "resolution_time_hours": 8.0
+  },
+  {
+    "repair_id": "REP-0074",
+    "customer_description": "The car makes a loud thumping noise when turning right at low speed. It almost feels like something is catching.",
+    "fault_category": "steering_suspension",
+    "urgency": "book-in",
+    "resolution": "Offside front CV joint boot split, grease lost and joint worn. Driveshaft replaced as complete assembly.",
+    "vehicle_data": { "make": "Skoda", "model": "Octavia", "year": 2017, "engine_type": "diesel", "mileage": 88600, "vin": "TMBZZZ1Z0HM801274" },
+    "parts_needed": ["driveshaft front right"],
+    "resolution_time_hours": 2.5
+  },
+  {
+    "repair_id": "REP-0075",
+    "customer_description": "My battery keeps going flat overnight. I charged it and it was fine but went flat again after two days.",
+    "fault_category": "electrical",
+    "urgency": "book-in",
+    "resolution": "Parasitic drain test identified 450mA draw with engine off — well above 50mA acceptable limit. Traced to aftermarket dashcam direct-wired to always-on circuit. Customer advised on correct installation.",
+    "vehicle_data": { "make": "Mercedes-Benz", "model": "E-Class", "year": 2019, "engine_type": "diesel", "mileage": 53200, "vin": "WDD2130421B912375" },
+    "parts_needed": [],
+    "resolution_time_hours": 2.0
+  },
+  {
+    "repair_id": "REP-0076",
+    "customer_description": "There's a knocking noise from the rear of the car when I go around corners or over bumps.",
+    "fault_category": "steering_suspension",
+    "urgency": "book-in",
+    "resolution": "Rear anti-roll bar bushes worn — visible cracking and play. Both rear anti-roll bar bushes replaced.",
+    "vehicle_data": { "make": "Volkswagen", "model": "Golf", "year": 2015, "engine_type": "petrol", "mileage": 93400, "vin": "WVWZZZ1KZFM023476" },
+    "parts_needed": ["anti-roll bar bush rear x2"],
+    "resolution_time_hours": 1.5
+  },
+  {
+    "repair_id": "REP-0077",
+    "customer_description": "The engine is making a deep rumbling or growling noise that wasn't there before. It gets louder under load.",
+    "fault_category": "engine",
+    "urgency": "drive-to-nearest",
+    "resolution": "Big end bearing knock confirmed by oil pressure test (1.2 bar at idle, below 2 bar minimum). Short engine replacement recommended. Engine replaced with remanufactured unit.",
+    "vehicle_data": { "make": "Ford", "model": "Galaxy", "year": 2014, "engine_type": "diesel", "mileage": 172400, "vin": "WF0EXXGCEFHS245677" },
+    "parts_needed": ["remanufactured engine", "engine oil 5W-30 7L", "oil filter", "coolant 5L"],
+    "resolution_time_hours": 16.0
+  },
+  {
+    "repair_id": "REP-0078",
+    "customer_description": "My car's air conditioning makes a rattling sound when it's switched on but doesn't make the noise when it's off.",
+    "fault_category": "hvac",
+    "urgency": "book-in",
+    "resolution": "AC compressor clutch bearing worn causing rattle when engaged. Compressor replaced and system recharged.",
+    "vehicle_data": { "make": "Audi", "model": "Q3", "year": 2016, "engine_type": "petrol", "mileage": 77800, "vin": "WAUZZZ8U7GA356778" },
+    "parts_needed": ["AC compressor", "R134a refrigerant 500g", "receiver drier"],
+    "resolution_time_hours": 4.5
+  },
+  {
+    "repair_id": "REP-0079",
+    "customer_description": "The power steering warning light came on and I noticed the steering is heavier than usual.",
+    "fault_category": "steering_suspension",
+    "urgency": "drive-to-nearest",
+    "resolution": "EPS control module fault stored. Module software update applied via OEM diagnostic — known issue resolved by update.",
+    "vehicle_data": { "make": "Skoda", "model": "Superb", "year": 2019, "engine_type": "diesel", "mileage": 48300, "vin": "TMBZZZ3V0KM467879" },
+    "parts_needed": [],
+    "resolution_time_hours": 1.0
+  },
+  {
+    "repair_id": "REP-0080",
+    "customer_description": "There's water getting into the car when it rains heavily. I think it's coming through the door seals.",
+    "fault_category": "bodywork_accessories",
+    "urgency": "book-in",
+    "resolution": "Nearside front door seal cracked and no longer sealing against the A-pillar. Door seal replaced and water test passed.",
+    "vehicle_data": { "make": "Seat", "model": "Leon", "year": 2014, "engine_type": "diesel", "mileage": 108900, "vin": "VSSZZZ5FZEM578980" },
+    "parts_needed": ["door seal front left"],
+    "resolution_time_hours": 1.5
+  },
+  {
+    "repair_id": "REP-0081",
+    "customer_description": "The car is making a ticking sound that speeds up as I rev the engine. It sounds metallic.",
+    "fault_category": "engine",
+    "urgency": "book-in",
+    "resolution": "Exhaust manifold crack found on cylinder 3 port. Manifold replaced and new gasket fitted.",
+    "vehicle_data": { "make": "BMW", "model": "1 Series", "year": 2014, "engine_type": "petrol", "mileage": 104700, "vin": "WBA1N71080NM690081" },
+    "parts_needed": ["exhaust manifold", "exhaust manifold gasket"],
+    "resolution_time_hours": 4.0
+  },
+  {
+    "repair_id": "REP-0082",
+    "customer_description": "The AdBlue warning light has come on. I'm not sure what AdBlue is or where to put it.",
+    "fault_category": "emissions",
+    "urgency": "book-in",
+    "resolution": "AdBlue tank level critically low. Tank refilled with 10L of AdBlue. Customer shown location of filler cap and advised on refill intervals.",
+    "vehicle_data": { "make": "Volkswagen", "model": "Touareg", "year": 2019, "engine_type": "diesel", "mileage": 67400, "vin": "WVGZZZ7PZKM801282" },
+    "parts_needed": ["AdBlue 10L"],
+    "resolution_time_hours": 0.5
+  },
+  {
+    "repair_id": "REP-0083",
+    "customer_description": "I'm getting a loud hissing sound from the engine and the car has lost a lot of power suddenly.",
+    "fault_category": "engine",
+    "urgency": "do-not-drive",
+    "resolution": "Turbocharger inlet hose blown off at clamp due to boost pressure spike. Hose reconnected and clamp replaced. Boost pressure solenoid also replaced as valve was sticking.",
+    "vehicle_data": { "make": "Audi", "model": "S4", "year": 2017, "engine_type": "petrol", "mileage": 61200, "vin": "WAUZZZ8W7HA912383" },
+    "parts_needed": ["turbo inlet hose clamp", "boost pressure solenoid"],
+    "resolution_time_hours": 2.0
+  },
+  {
+    "repair_id": "REP-0084",
+    "customer_description": "The car starts then immediately stalls. It won't keep running at all.",
+    "fault_category": "fuel_system",
+    "urgency": "do-not-drive",
+    "resolution": "Fuel pump primary fuse blown. Fuse replaced but blew again — fuel pump motor shorted internally. Pump replaced and circuit tested.",
+    "vehicle_data": { "make": "Skoda", "model": "Fabia", "year": 2015, "engine_type": "petrol", "mileage": 87300, "vin": "TMBZZZ6Y0FM023484" },
+    "parts_needed": ["fuel pump", "30A blade fuse x3"],
+    "resolution_time_hours": 3.0
+  },
+  {
+    "repair_id": "REP-0085",
+    "customer_description": "My car is leaking a reddish or pinkish liquid. It's not oil and it doesn't smell like fuel.",
+    "fault_category": "transmission",
+    "urgency": "drive-to-nearest",
+    "resolution": "Automatic transmission fluid leak from torque converter seal. Seal replaced and ATF level restored. Gearbox function confirmed.",
+    "vehicle_data": { "make": "Audi", "model": "A8", "year": 2017, "engine_type": "petrol", "mileage": 84700, "vin": "WAUZZZ4H7HA134585" },
+    "parts_needed": ["torque converter oil seal", "ATF fluid 4L"],
+    "resolution_time_hours": 5.0
+  },
+  {
+    "repair_id": "REP-0086",
+    "customer_description": "I hear a clicking or popping noise from the front of the car when I set off from a standstill.",
+    "fault_category": "steering_suspension",
+    "urgency": "book-in",
+    "resolution": "Front lower ball joint worn with audible click under load. Both front lower ball joints replaced and wheel alignment reset.",
+    "vehicle_data": { "make": "Mercedes-Benz", "model": "GLA", "year": 2016, "engine_type": "diesel", "mileage": 79400, "vin": "WDC1560421G245686" },
+    "parts_needed": ["lower ball joint x2"],
+    "resolution_time_hours": 3.0
+  },
+  {
+    "repair_id": "REP-0087",
+    "customer_description": "The windscreen washer doesn't spray water anymore. I can hear the pump running but nothing comes out.",
+    "fault_category": "bodywork_accessories",
+    "urgency": "book-in",
+    "resolution": "Washer jet nozzle on driver side blocked with limescale. Both jets cleaned with needle and washer fluid replaced with screenwash concentrate mix.",
+    "vehicle_data": { "make": "Volkswagen", "model": "Polo", "year": 2018, "engine_type": "petrol", "mileage": 34200, "vin": "WVWZZZ6RZJM356787" },
+    "parts_needed": ["screenwash concentrate 1L"],
+    "resolution_time_hours": 0.5
+  },
+  {
+    "repair_id": "REP-0088",
+    "customer_description": "The brake pedal is pulsating when I press it — I can feel a vibration through my foot.",
+    "fault_category": "brakes",
+    "urgency": "book-in",
+    "resolution": "Front brake discs warped beyond tolerance (run-out measured at 0.18mm, max 0.07mm). Both front discs replaced along with brake pads.",
+    "vehicle_data": { "make": "Ford", "model": "Mondeo", "year": 2017, "engine_type": "diesel", "mileage": 94300, "vin": "WF0EXXGCEFHS467888" },
+    "parts_needed": ["front brake disc x2", "front brake pad set"],
+    "resolution_time_hours": 2.5
+  },
+  {
+    "repair_id": "REP-0089",
+    "customer_description": "There's a strong smell of diesel inside the car, especially noticeable in the morning.",
+    "fault_category": "fuel_system",
+    "urgency": "do-not-drive",
+    "resolution": "Diesel fuel return pipe union cracked at injector 3 — fuel weeping onto hot engine. Union and return pipe replaced and smoke test confirmed seal.",
+    "vehicle_data": { "make": "Skoda", "model": "Octavia", "year": 2016, "engine_type": "diesel", "mileage": 99700, "vin": "TMBZZZ1Z0GM578989" },
+    "parts_needed": ["injector return pipe union", "fuel return pipe section"],
+    "resolution_time_hours": 2.0
+  },
+  {
+    "repair_id": "REP-0090",
+    "customer_description": "My parking sensors keep beeping even when there's nothing near the car.",
+    "fault_category": "electrical",
+    "urgency": "book-in",
+    "resolution": "Rear nearside parking sensor coated in mud causing false readings. All four rear sensors cleaned. One sensor found cracked — replaced.",
+    "vehicle_data": { "make": "Audi", "model": "Q5", "year": 2018, "engine_type": "diesel", "mileage": 56300, "vin": "WAUZZZ8R7JA690090" },
+    "parts_needed": ["parking sensor x1"],
+    "resolution_time_hours": 1.0
+  },
+  {
+    "repair_id": "REP-0091",
+    "customer_description": "The car horn has stopped working. I pressed it and got nothing.",
+    "fault_category": "electrical",
+    "urgency": "book-in",
+    "resolution": "Horn relay in engine bay fuse box failed. Relay replaced and horn function confirmed.",
+    "vehicle_data": { "make": "Seat", "model": "Toledo", "year": 2015, "engine_type": "petrol", "mileage": 68100, "vin": "VSSZZZ3P0FM801291" },
+    "parts_needed": ["horn relay"],
+    "resolution_time_hours": 0.5
+  },
+  {
+    "repair_id": "REP-0092",
+    "customer_description": "My car is using coolant but I can't see any leaks. The level drops gradually over a few weeks.",
+    "fault_category": "cooling",
+    "urgency": "book-in",
+    "resolution": "Combustion gas test positive — head gasket weeping on cylinder 4. Cylinder head removed, head gasket replaced, head resurfaced.",
+    "vehicle_data": { "make": "BMW", "model": "3 Series", "year": 2013, "engine_type": "petrol", "mileage": 138200, "vin": "WBA3A5G57DNM912392" },
+    "parts_needed": ["head gasket set", "coolant 5L", "head bolts x10"],
+    "resolution_time_hours": 9.0
+  },
+  {
+    "repair_id": "REP-0093",
+    "customer_description": "The steering wheel is vibrating when I drive over 50 mph. It's noticeable through my hands.",
+    "fault_category": "steering_suspension",
+    "urgency": "book-in",
+    "resolution": "Front nearside tyre had a nail causing slow puncture and slight underinflation. Tyre repaired and all wheels balanced.",
+    "vehicle_data": { "make": "Volkswagen", "model": "Golf", "year": 2020, "engine_type": "petrol", "mileage": 22700, "vin": "WVWZZZ1KZLM023493" },
+    "parts_needed": ["tyre plug repair kit"],
+    "resolution_time_hours": 1.0
+  },
+  {
+    "repair_id": "REP-0094",
+    "customer_description": "I can hear water sloshing around inside the car when I go round corners. It sounds like it's under the dashboard.",
+    "fault_category": "hvac",
+    "urgency": "book-in",
+    "resolution": "Evaporator drain tube blocked causing condensate to pool in HVAC housing. Drain tube cleared and condensate tray flushed.",
+    "vehicle_data": { "make": "Skoda", "model": "Octavia", "year": 2018, "engine_type": "diesel", "mileage": 64700, "vin": "TMBZZZ1Z0JM134594" },
+    "parts_needed": [],
+    "resolution_time_hours": 1.0
+  },
+  {
+    "repair_id": "REP-0095",
+    "customer_description": "There's black smoke from the exhaust when I accelerate hard. More than I think is normal.",
+    "fault_category": "emissions",
+    "urgency": "book-in",
+    "resolution": "Boost pressure sensor faulty causing ECU to over-fuel under load. Boost pressure sensor replaced and fuelling maps confirmed within spec.",
+    "vehicle_data": { "make": "Audi", "model": "A6", "year": 2015, "engine_type": "diesel", "mileage": 121900, "vin": "WAUZZZ4G7FN245695" },
+    "parts_needed": ["boost pressure sensor"],
+    "resolution_time_hours": 1.5
+  },
+  {
+    "repair_id": "REP-0096",
+    "customer_description": "The car shakes badly when I brake from motorway speed. It doesn't happen at low speed.",
+    "fault_category": "brakes",
+    "urgency": "book-in",
+    "resolution": "Rear brake discs heavily corroded and lipped — causing judder above 50mph. Both rear discs and pads replaced.",
+    "vehicle_data": { "make": "Mercedes-Benz", "model": "C-Class", "year": 2015, "engine_type": "diesel", "mileage": 98600, "vin": "WDD2050041F356796" },
+    "parts_needed": ["rear brake disc x2", "rear brake pad set"],
+    "resolution_time_hours": 2.5
+  },
+  {
+    "repair_id": "REP-0097",
+    "customer_description": "The car is making a loud whirring sound when I drive. It changes when I move the steering wheel slightly left or right.",
+    "fault_category": "steering_suspension",
+    "urgency": "book-in",
+    "resolution": "Front right wheel bearing worn — noise changes with lateral load transfer when steering. Bearing replaced.",
+    "vehicle_data": { "make": "Ford", "model": "Focus", "year": 2016, "engine_type": "petrol", "mileage": 81300, "vin": "WF0DXXGCDFHS467897" },
+    "parts_needed": ["front wheel bearing right"],
+    "resolution_time_hours": 2.5
+  },
+  {
+    "repair_id": "REP-0098",
+    "customer_description": "My car won't lock remotely anymore. The key fob buttons don't work but the key itself is fine.",
+    "fault_category": "electrical",
+    "urgency": "book-in",
+    "resolution": "Key fob battery flat. Battery replaced (CR2032). Fob re-paired to vehicle comfort module.",
+    "vehicle_data": { "make": "Volkswagen", "model": "Tiguan", "year": 2019, "engine_type": "diesel", "mileage": 38700, "vin": "WVGZZZ5NZKM578998" },
+    "parts_needed": ["CR2032 battery"],
+    "resolution_time_hours": 0.5
+  },
+  {
+    "repair_id": "REP-0099",
+    "customer_description": "The engine starts but immediately produces a loud rattling sound and the oil pressure warning light is on.",
+    "fault_category": "engine",
+    "urgency": "do-not-drive",
+    "resolution": "Oil pressure light on at startup — oil level critically low due to undetected sump gasket leak. Engine off immediately. Sump gasket replaced, oil and filter changed, system checked for bearing damage.",
+    "vehicle_data": { "make": "BMW", "model": "5 Series", "year": 2016, "engine_type": "petrol", "mileage": 94100, "vin": "WBA5A7C54GD690099" },
+    "parts_needed": ["sump gasket", "engine oil 5W-40 5L", "oil filter"],
+    "resolution_time_hours": 3.5
+  },
+  {
+    "repair_id": "REP-0100",
+    "customer_description": "The car pulls very strongly to one side whenever I brake. It almost feels like it's trying to turn.",
+    "fault_category": "brakes",
+    "urgency": "do-not-drive",
+    "resolution": "Front left caliper piston seized causing near-complete brake lock on that wheel. Caliper replaced. All brake fluid also replaced as it was contaminated with moisture.",
+    "vehicle_data": { "make": "Audi", "model": "A4", "year": 2016, "engine_type": "diesel", "mileage": 107800, "vin": "WAUZZZ8K7GN801200" },
+    "parts_needed": ["front brake caliper left", "brake fluid DOT4 1L"],
+    "resolution_time_hours": 3.0
+  },
+  {
+    "repair_id": "REP-0101",
+    "customer_description": "There is a faint hissing noise from under the bonnet, and I can see a small wet patch on the engine.",
+    "fault_category": "cooling",
+    "urgency": "drive-to-nearest",
+    "resolution": "Small coolant leak from heater hose connector. Connector clip broken — hose and clip replaced.",
+    "vehicle_data": { "make": "Skoda", "model": "Scala", "year": 2020, "engine_type": "petrol", "mileage": 21400, "vin": "TMBJJ7NS0LM012301" },
+    "parts_needed": ["heater hose connector", "coolant 1L"],
+    "resolution_time_hours": 1.5
+  },
+  {
+    "repair_id": "REP-0102",
+    "customer_description": "The car makes a loud clunk when I engage first gear from a standstill. Only in first.",
+    "fault_category": "transmission",
+    "urgency": "book-in",
+    "resolution": "Gearbox mount worn allowing excessive movement on gear engagement. Mount replaced and gearbox alignment checked.",
+    "vehicle_data": { "make": "Seat", "model": "Leon", "year": 2016, "engine_type": "diesel", "mileage": 92400, "vin": "VSSZZZ5FZGM134502" },
+    "parts_needed": ["gearbox mount"],
+    "resolution_time_hours": 2.0
+  },
+  {
+    "repair_id": "REP-0103",
+    "customer_description": "My diesel car is taking a very long time to warm up and the cabin heater takes ages to get warm.",
+    "fault_category": "cooling",
+    "urgency": "book-in",
+    "resolution": "Thermostat stuck open causing engine to run cold. Thermostat replaced and warm-up time tested — normal at 4 minutes.",
+    "vehicle_data": { "make": "Volkswagen", "model": "Passat", "year": 2015, "engine_type": "diesel", "mileage": 113800, "vin": "WVWZZZ3CZFM245603" },
+    "parts_needed": ["thermostat"],
+    "resolution_time_hours": 1.5
+  },
+  {
+    "repair_id": "REP-0104",
+    "customer_description": "The rear wiper has stopped working. The front wipers are fine.",
+    "fault_category": "electrical",
+    "urgency": "book-in",
+    "resolution": "Rear wiper motor failed. Motor replaced and wiper operation confirmed on all settings.",
+    "vehicle_data": { "make": "Audi", "model": "Q2", "year": 2019, "engine_type": "petrol", "mileage": 29700, "vin": "WAUZZZ4G7KA356704" },
+    "parts_needed": ["rear wiper motor"],
+    "resolution_time_hours": 1.5
+  },
+  {
+    "repair_id": "REP-0105",
+    "customer_description": "My car makes a metallic scraping noise from the rear near one of the wheels. It sounds like it's dragging something.",
+    "fault_category": "brakes",
+    "urgency": "drive-to-nearest",
+    "resolution": "Rear nearside brake pad wear indicator contacting disc — pads worn to minimum. Rear pads replaced and discs measured — within serviceable limit.",
+    "vehicle_data": { "make": "BMW", "model": "X1", "year": 2018, "engine_type": "diesel", "mileage": 67200, "vin": "WBA84810X0NM467805" },
+    "parts_needed": ["rear brake pad set"],
+    "resolution_time_hours": 1.5
+  },
+  {
+    "repair_id": "REP-0106",
+    "customer_description": "The car judders when I go over about 70 mph. It's a rhythmic vibration through the whole car.",
+    "fault_category": "tyres",
+    "urgency": "book-in",
+    "resolution": "One front tyre found to have internal belt separation causing periodic imbalance. Tyre replaced and all four wheels rebalanced.",
+    "vehicle_data": { "make": "Mercedes-Benz", "model": "CLA", "year": 2017, "engine_type": "petrol", "mileage": 72400, "vin": "WDD1173031J578906" },
+    "parts_needed": ["tyre 225/45 R17"],
+    "resolution_time_hours": 1.5
+  },
+  {
+    "repair_id": "REP-0107",
+    "customer_description": "The car has started making a chirping or squeaking noise that goes away when I press the clutch pedal.",
+    "fault_category": "transmission",
+    "urgency": "book-in",
+    "resolution": "Clutch release bearing worn — noise eliminates when clutch pressed disengaging bearing from flywheel. Full clutch kit replaced.",
+    "vehicle_data": { "make": "Ford", "model": "Focus", "year": 2015, "engine_type": "petrol", "mileage": 96800, "vin": "WF0DXXGCDFHS690107" },
+    "parts_needed": ["clutch kit (pressure plate, friction disc, release bearing)"],
+    "resolution_time_hours": 5.0
+  },
+  {
+    "repair_id": "REP-0108",
+    "customer_description": "There's a chemical or sweet smell inside the car when the heating is running. It's a bit like syrup.",
+    "fault_category": "cooling",
+    "urgency": "book-in",
+    "resolution": "Heater matrix leaking coolant into HVAC housing — confirming sweet smell (ethylene glycol). Matrix replaced and carpet dried out.",
+    "vehicle_data": { "make": "Volkswagen", "model": "Golf", "year": 2014, "engine_type": "petrol", "mileage": 114200, "vin": "WVWZZZ1KZEM801208" },
+    "parts_needed": ["heater matrix", "coolant 2L"],
+    "resolution_time_hours": 6.0
+  },
+  {
+    "repair_id": "REP-0109",
+    "customer_description": "The check engine light is on and I've noticed the exhaust smells quite strong when I'm stuck in traffic.",
+    "fault_category": "emissions",
+    "urgency": "book-in",
+    "resolution": "Fault code P0420 — catalyst efficiency below threshold. Catalytic converter replaced. Oxygen sensor downstream also replaced as it was reading slow.",
+    "vehicle_data": { "make": "Skoda", "model": "Octavia", "year": 2013, "engine_type": "petrol", "mileage": 143700, "vin": "TMBZZZ1Z0DM912309" },
+    "parts_needed": ["catalytic converter", "downstream lambda sensor"],
+    "resolution_time_hours": 3.5
+  },
+  {
+    "repair_id": "REP-0110",
+    "customer_description": "The car won't go above 3000 rpm. It just hits a rev limiter feeling and won't pull any harder.",
+    "fault_category": "engine_management",
+    "urgency": "drive-to-nearest",
+    "resolution": "Fault code P0236 — turbo boost sensor circuit range/performance. Boost sensor replaced and performance tested on road — boost normal at 1.4 bar.",
+    "vehicle_data": { "make": "Audi", "model": "A3", "year": 2017, "engine_type": "diesel", "mileage": 78300, "vin": "WAUZZZ8P7HA023410" },
+    "parts_needed": ["boost pressure sensor"],
+    "resolution_time_hours": 1.5
+  },
+  {
+    "repair_id": "REP-0111",
+    "customer_description": "My car's climate control fan only works on the highest setting. The lower speeds don't seem to work.",
+    "fault_category": "hvac",
+    "urgency": "book-in",
+    "resolution": "Heater blower motor resistor pack failed — common fault causing loss of lower fan speeds. Resistor replaced.",
+    "vehicle_data": { "make": "Seat", "model": "Alhambra", "year": 2016, "engine_type": "diesel", "mileage": 89400, "vin": "VSSZZZ7N0GM134611" },
+    "parts_needed": ["blower motor resistor"],
+    "resolution_time_hours": 1.0
+  },
+  {
+    "repair_id": "REP-0112",
+    "customer_description": "The exhaust is very loud suddenly. It started overnight — sounded normal yesterday.",
+    "fault_category": "exhaust",
+    "urgency": "book-in",
+    "resolution": "Exhaust front flex section cracked at weld joint causing loud blowing. Section replaced with new flexi-pipe and gasket.",
+    "vehicle_data": { "make": "BMW", "model": "3 Series", "year": 2015, "engine_type": "diesel", "mileage": 118700, "vin": "WBA3A5G57FNM245712" },
+    "parts_needed": ["flex pipe section", "exhaust gasket"],
+    "resolution_time_hours": 2.0
+  },
+  {
+    "repair_id": "REP-0113",
+    "customer_description": "There's a horrible grinding sound that gets louder in cold weather. It seems to come from under the bonnet when I first start.",
+    "fault_category": "engine",
+    "urgency": "book-in",
+    "resolution": "Starter motor drive pinion worn — engaging noisily with ring gear when cold. Starter motor replaced.",
+    "vehicle_data": { "make": "Volkswagen", "model": "Caddy", "year": 2015, "engine_type": "diesel", "mileage": 124500, "vin": "WV2ZZZ2KZFM356813" },
+    "parts_needed": ["starter motor"],
+    "resolution_time_hours": 2.0
+  },
+  {
+    "repair_id": "REP-0114",
+    "customer_description": "The airbag light is on constantly. I haven't been in any accidents. It appeared after I had some work done on the car recently.",
+    "fault_category": "electrical",
+    "urgency": "book-in",
+    "resolution": "Fault code B0090 — driver seat belt pre-tensioner circuit resistance too high. Connector under seat disturbed during previous work. Connector reseated and airbag system cleared.",
+    "vehicle_data": { "make": "Audi", "model": "A5", "year": 2018, "engine_type": "petrol", "mileage": 51200, "vin": "WAUZZZ8T7JA467914" },
+    "parts_needed": [],
+    "resolution_time_hours": 1.0
+  },
+  {
+    "repair_id": "REP-0115",
+    "customer_description": "The car vibrates when idling in gear, like at a red light. It's fine in neutral.",
+    "fault_category": "engine",
+    "urgency": "book-in",
+    "resolution": "Engine mount on gearbox side collapsed — visible rubber failure and metallic contact. Engine mount replaced and idle in gear confirmed smooth.",
+    "vehicle_data": { "make": "Skoda", "model": "Octavia", "year": 2016, "engine_type": "diesel", "mileage": 108400, "vin": "TMBZZZ1Z0GM578915" },
+    "parts_needed": ["engine mount gearbox side"],
+    "resolution_time_hours": 2.5
+  },
+  {
+    "repair_id": "REP-0116",
+    "customer_description": "My fog lights won't turn on. The button lights up but no light comes from the front.",
+    "fault_category": "electrical",
+    "urgency": "book-in",
+    "resolution": "Both front fog light bulbs blown — likely from voltage spike. Bulbs replaced and wiring checked for chafing.",
+    "vehicle_data": { "make": "Ford", "model": "Fiesta", "year": 2017, "engine_type": "petrol", "mileage": 43200, "vin": "WF0DXXGCDHHS690116" },
+    "parts_needed": ["H8 fog light bulb x2"],
+    "resolution_time_hours": 0.5
+  },
+  {
+    "repair_id": "REP-0117",
+    "customer_description": "There's a strong vibration in the whole car when I'm at motorway speed. It's not just the steering wheel.",
+    "fault_category": "tyres",
+    "urgency": "book-in",
+    "resolution": "Rear tyres significantly out of balance. All four wheels balanced and tyres inspected — no structural damage found.",
+    "vehicle_data": { "make": "Mercedes-Benz", "model": "E-Class", "year": 2018, "engine_type": "diesel", "mileage": 63400, "vin": "WDD2130421J801217" },
+    "parts_needed": [],
+    "resolution_time_hours": 1.0
+  },
+  {
+    "repair_id": "REP-0118",
+    "customer_description": "My car has been running really hot. The temperature gauge is higher than I've ever seen it before.",
+    "fault_category": "cooling",
+    "urgency": "do-not-drive",
+    "resolution": "Cooling fan relay failed — fan not running when stationary. Temperature reaching 110°C at idle. Relay replaced and fan operation confirmed.",
+    "vehicle_data": { "make": "Volkswagen", "model": "Golf", "year": 2017, "engine_type": "petrol", "mileage": 67800, "vin": "WVWZZZ1KZHM912318" },
+    "parts_needed": ["cooling fan relay"],
+    "resolution_time_hours": 1.0
+  },
+  {
+    "repair_id": "REP-0119",
+    "customer_description": "There's a banging sound from the engine when I go over bumps, like a single loud knock.",
+    "fault_category": "engine",
+    "urgency": "book-in",
+    "resolution": "Engine torque mount broken — engine rocking under load and hitting crossmember. Torque mount replaced.",
+    "vehicle_data": { "make": "Seat", "model": "Ibiza", "year": 2017, "engine_type": "petrol", "mileage": 58700, "vin": "VSSZZZ6J0HM023419" },
+    "parts_needed": ["engine torque mount"],
+    "resolution_time_hours": 2.0
+  },
+  {
+    "repair_id": "REP-0120",
+    "customer_description": "The gears feel notchy and stiff, especially going from fourth to third when slowing down.",
+    "fault_category": "transmission",
+    "urgency": "book-in",
+    "resolution": "Gearbox oil badly degraded — dark colour and burnt smell. Drained and refilled with correct grade. Gear change quality confirmed improved.",
+    "vehicle_data": { "make": "BMW", "model": "2 Series", "year": 2016, "engine_type": "petrol", "mileage": 87600, "vin": "WBA2J7102GM134520" },
+    "parts_needed": ["gearbox oil 75W-90 2L"],
+    "resolution_time_hours": 1.0
+  },
+  {
+    "repair_id": "REP-0121",
+    "customer_description": "I notice a very faint sweet smell from the front of the car but I can't see anything obvious.",
+    "fault_category": "cooling",
+    "urgency": "book-in",
+    "resolution": "Small coolant seep from expansion tank body — hairline crack on seam. Tank replaced and system pressure tested.",
+    "vehicle_data": { "make": "Audi", "model": "A4", "year": 2018, "engine_type": "diesel", "mileage": 74300, "vin": "WAUZZZ8K7JA245621" },
+    "parts_needed": ["coolant expansion tank", "coolant 1L"],
+    "resolution_time_hours": 1.5
+  },
+  {
+    "repair_id": "REP-0122",
+    "customer_description": "The gear lever feels like it has a lot of play in it and rattles when the engine is running.",
+    "fault_category": "transmission",
+    "urgency": "book-in",
+    "resolution": "Gear lever gaiter and selector bush worn. Selector bush kit replaced and lever play reduced to spec.",
+    "vehicle_data": { "make": "Skoda", "model": "Octavia", "year": 2014, "engine_type": "diesel", "mileage": 128900, "vin": "TMBZZZ1Z0EM356822" },
+    "parts_needed": ["gear selector bush kit"],
+    "resolution_time_hours": 1.5
+  },
+  {
+    "repair_id": "REP-0123",
+    "customer_description": "The temperature inside the car gets very cold on one side and normal on the other. The dual zone climate doesn't seem to be working properly.",
+    "fault_category": "hvac",
+    "urgency": "book-in",
+    "resolution": "Passenger side blend door actuator seized. Actuator replaced and dual-zone temperature calibration performed.",
+    "vehicle_data": { "make": "Mercedes-Benz", "model": "S-Class", "year": 2018, "engine_type": "petrol", "mileage": 58700, "vin": "WDD2221781A467923" },
+    "parts_needed": ["blend door actuator passenger"],
+    "resolution_time_hours": 3.0
+  },
+  {
+    "repair_id": "REP-0124",
+    "customer_description": "There's a burning smell from the clutch when I'm driving in heavy traffic. I also need to press it harder than usual.",
+    "fault_category": "transmission",
+    "urgency": "book-in",
+    "resolution": "Clutch friction material severely worn and burning due to city driving habits. Full clutch kit replaced and flywheel inspected — within spec.",
+    "vehicle_data": { "make": "Volkswagen", "model": "Up", "year": 2018, "engine_type": "petrol", "mileage": 56700, "vin": "WVWZZZ1SZJM578924" },
+    "parts_needed": ["clutch kit (pressure plate, friction disc, release bearing)"],
+    "resolution_time_hours": 4.5
+  },
+  {
+    "repair_id": "REP-0125",
+    "customer_description": "The car feels very unstable at speed and the tyre pressure warning light is on.",
+    "fault_category": "tyres",
+    "urgency": "do-not-drive",
+    "resolution": "Offside rear tyre had slow puncture from screw — pressure 14 PSI. Tyre repaired and TPMS system reset.",
+    "vehicle_data": { "make": "Audi", "model": "Q7", "year": 2019, "engine_type": "diesel", "mileage": 42300, "vin": "WAUZZZ4M7KD690125" },
+    "parts_needed": ["tyre puncture repair"],
+    "resolution_time_hours": 1.0
+  },
+  {
+    "repair_id": "REP-0126",
+    "customer_description": "The front of the car feels like it's scraping or dragging. I heard a bang when I went over a speed bump.",
+    "fault_category": "bodywork_accessories",
+    "urgency": "book-in",
+    "resolution": "Front undertray loose — two clips broken. Undertray clipped up and new clips fitted.",
+    "vehicle_data": { "make": "Seat", "model": "Ateca", "year": 2019, "engine_type": "diesel", "mileage": 33400, "vin": "VSSZZZ5FZ KM801226" },
+    "parts_needed": ["undertray clip x4"],
+    "resolution_time_hours": 0.5
+  },
+  {
+    "repair_id": "REP-0127",
+    "customer_description": "My automatic car sometimes struggles to find the right gear on a hill. It hunts between gears repeatedly.",
+    "fault_category": "transmission",
+    "urgency": "book-in",
+    "resolution": "Torque converter clutch solenoid fault causing gearbox hunting. Valve body removed and solenoid replaced. Gearbox relearned.",
+    "vehicle_data": { "make": "BMW", "model": "7 Series", "year": 2016, "engine_type": "diesel", "mileage": 118900, "vin": "WBA7G21000NM023427" },
+    "parts_needed": ["TCC solenoid"],
+    "resolution_time_hours": 4.0
+  },
+  {
+    "repair_id": "REP-0128",
+    "customer_description": "The car seems to use far more fuel than usual on long journeys. I'm getting noticeably fewer miles per tank.",
+    "fault_category": "engine_management",
+    "urgency": "book-in",
+    "resolution": "Fault code P0087 — fuel rail pressure too low. High pressure fuel pump worn. Pump replaced and fuel rail pressure confirmed at 1850 bar.",
+    "vehicle_data": { "make": "Volkswagen", "model": "Passat", "year": 2017, "engine_type": "diesel", "mileage": 98600, "vin": "WVWZZZ3CZJM134528" },
+    "parts_needed": ["high pressure fuel pump"],
+    "resolution_time_hours": 3.0
+  },
+  {
+    "repair_id": "REP-0129",
+    "customer_description": "There's a clicking sound from the driver's door every time I open or close it.",
+    "fault_category": "bodywork_accessories",
+    "urgency": "book-in",
+    "resolution": "Door hinge pins worn — loose fit causing click. Both driver door hinges replaced and door gap adjusted.",
+    "vehicle_data": { "make": "Skoda", "model": "Kodiaq", "year": 2017, "engine_type": "diesel", "mileage": 68400, "vin": "TMBJJ7NS0HM245729" },
+    "parts_needed": ["door hinge x2"],
+    "resolution_time_hours": 2.0
+  },
+  {
+    "repair_id": "REP-0130",
+    "customer_description": "The car is misfiring and the engine management light came on. There's a smell of rotten eggs from the exhaust.",
+    "fault_category": "engine_management",
+    "urgency": "book-in",
+    "resolution": "Fault code P0300 and P0420. Catalytic converter damaged by misfires. Spark plugs replaced first, then cat replaced after confirming misfires resolved.",
+    "vehicle_data": { "make": "Audi", "model": "A3", "year": 2015, "engine_type": "petrol", "mileage": 93400, "vin": "WAUZZZ8P7FA356830" },
+    "parts_needed": ["spark plug x4", "catalytic converter"],
+    "resolution_time_hours": 4.5
+  },
+  {
+    "repair_id": "REP-0131",
+    "customer_description": "The gear stick is very stiff in the morning when the car is cold. It frees up after a few minutes.",
+    "fault_category": "transmission",
+    "urgency": "book-in",
+    "resolution": "Gearbox oil viscosity too high for climatic conditions — incorrect grade fitted previously. Drained and replaced with correct low-viscosity grade.",
+    "vehicle_data": { "make": "Volkswagen", "model": "Golf", "year": 2018, "engine_type": "petrol", "mileage": 49700, "vin": "WVWZZZ1KZJM467931" },
+    "parts_needed": ["gearbox oil 75W-80 2L"],
+    "resolution_time_hours": 1.0
+  },
+  {
+    "repair_id": "REP-0132",
+    "customer_description": "The lane keep assist keeps warning me even when I'm driving in a straight line and not near any lane markings.",
+    "fault_category": "electrical",
+    "urgency": "book-in",
+    "resolution": "Front camera dirty causing erroneous lane detection. Camera lens cleaned and system recalibrated on static rig.",
+    "vehicle_data": { "make": "Mercedes-Benz", "model": "A-Class", "year": 2020, "engine_type": "petrol", "mileage": 19700, "vin": "WDD1770031L023432" },
+    "parts_needed": [],
+    "resolution_time_hours": 1.0
+  },
+  {
+    "repair_id": "REP-0133",
+    "customer_description": "One of my tyres looks lower than the others when I check visually but the warning light hasn't come on yet.",
+    "fault_category": "tyres",
+    "urgency": "book-in",
+    "resolution": "Nearside front tyre at 22 PSI — slow leak from corroded alloy rim bead seat. Rim cleaned, tyre reseated with sealant and inflated to 32 PSI. TPMS checked.",
+    "vehicle_data": { "make": "Ford", "model": "Focus", "year": 2019, "engine_type": "petrol", "mileage": 38700, "vin": "WF0DXXGCDJHS134633" },
+    "parts_needed": ["tyre bead sealant"],
+    "resolution_time_hours": 1.0
+  },
+  {
+    "repair_id": "REP-0134",
+    "customer_description": "There's a smell of burning plastic when I have the heater on full blast for a while.",
+    "fault_category": "hvac",
+    "urgency": "book-in",
+    "resolution": "Blower motor brushes worn causing motor to overheat. Motor replaced and duct inspected for any melted material.",
+    "vehicle_data": { "make": "Skoda", "model": "Octavia", "year": 2015, "engine_type": "diesel", "mileage": 118400, "vin": "TMBZZZ1Z0FM578934" },
+    "parts_needed": ["heater blower motor"],
+    "resolution_time_hours": 2.0
+  },
+  {
+    "repair_id": "REP-0135",
+    "customer_description": "My car is making a loud boom or resonance noise at around 70 mph only. It's like a low-pitched drone.",
+    "fault_category": "tyres",
+    "urgency": "book-in",
+    "resolution": "Rear tyres worn unevenly on outer edge due to previous alignment issue. Both rear tyres replaced and four-wheel alignment corrected.",
+    "vehicle_data": { "make": "BMW", "model": "3 Series", "year": 2017, "engine_type": "diesel", "mileage": 88700, "vin": "WBA8A9C57HD690135" },
+    "parts_needed": ["tyre 225/45 R17 x2"],
+    "resolution_time_hours": 2.5
+  },
+  {
+    "repair_id": "REP-0136",
+    "customer_description": "The car started smoking from under the bonnet and I could smell something burning strongly.",
+    "fault_category": "engine",
+    "urgency": "do-not-drive",
+    "resolution": "Oil leak from valve cover onto exhaust manifold causing smoke. Valve cover gasket replaced and oil residue cleaned from manifold.",
+    "vehicle_data": { "make": "Audi", "model": "A4", "year": 2015, "engine_type": "petrol", "mileage": 107200, "vin": "WAUZZZ8K7FA801236" },
+    "parts_needed": ["valve cover gasket"],
+    "resolution_time_hours": 2.0
+  },
+  {
+    "repair_id": "REP-0137",
+    "customer_description": "The car stalls when I use accessories like the rear heated window or full beam headlights.",
+    "fault_category": "electrical",
+    "urgency": "book-in",
+    "resolution": "Alternator output insufficient under high electrical load. Alternator replaced with higher amperage unit.",
+    "vehicle_data": { "make": "Seat", "model": "Leon", "year": 2014, "engine_type": "diesel", "mileage": 124700, "vin": "VSSZZZ5FZEM912337" },
+    "parts_needed": ["alternator 120A"],
+    "resolution_time_hours": 3.0
+  },
+  {
+    "repair_id": "REP-0138",
+    "customer_description": "The car makes a thumping sound from one wheel area when driving slowly. It's like a flat spot.",
+    "fault_category": "tyres",
+    "urgency": "book-in",
+    "resolution": "Flat spot on front nearside tyre caused by emergency braking lock-up. Tyre replaced.",
+    "vehicle_data": { "make": "Volkswagen", "model": "Tiguan", "year": 2018, "engine_type": "diesel", "mileage": 52300, "vin": "WVGZZZ5NZJM023438" },
+    "parts_needed": ["tyre 235/55 R17"],
+    "resolution_time_hours": 1.0
+  },
+  {
+    "repair_id": "REP-0139",
+    "customer_description": "My brake pedal has gone very hard and is almost impossible to press. I had to use a lot of force to stop.",
+    "fault_category": "brakes",
+    "urgency": "do-not-drive",
+    "resolution": "Brake servo vacuum hose split — no servo assistance. Hose replaced and pedal effort confirmed normal.",
+    "vehicle_data": { "make": "Ford", "model": "Mondeo", "year": 2016, "engine_type": "diesel", "mileage": 103700, "vin": "WF0EXXGCEFHS245739" },
+    "parts_needed": ["brake servo vacuum hose"],
+    "resolution_time_hours": 1.5
+  },
+  {
+    "repair_id": "REP-0140",
+    "customer_description": "There's a very loud backfire sound from the exhaust when I lift off the accelerator.",
+    "fault_category": "engine_management",
+    "urgency": "book-in",
+    "resolution": "Secondary air pump failed — unburned fuel entering exhaust during deceleration. Pump replaced and overrun fuelling trims checked.",
+    "vehicle_data": { "make": "BMW", "model": "5 Series", "year": 2014, "engine_type": "petrol", "mileage": 129800, "vin": "WBA5A7C54ED690140" },
+    "parts_needed": ["secondary air pump"],
+    "resolution_time_hours": 2.5
+  },
+  {
+    "repair_id": "REP-0141",
+    "customer_description": "The back of the car feels very floaty on motorway bends, like it's not gripping properly.",
+    "fault_category": "steering_suspension",
+    "urgency": "book-in",
+    "resolution": "Both rear shock absorbers leaked and worn. Replaced rear shock absorber pair.",
+    "vehicle_data": { "make": "Audi", "model": "A6", "year": 2016, "engine_type": "diesel", "mileage": 112700, "vin": "WAUZZZ4G7GN245641" },
+    "parts_needed": ["shock absorber rear x2"],
+    "resolution_time_hours": 3.5
+  },
+  {
+    "repair_id": "REP-0142",
+    "customer_description": "The car shudders when I brake at very low speed almost to a stop. It doesn't feel smooth at all.",
+    "fault_category": "brakes",
+    "urgency": "book-in",
+    "resolution": "Front brake pad material transferring unevenly onto disc surface — glazed patches. Discs cleaned and pads bedded in with controlled stops.",
+    "vehicle_data": { "make": "Skoda", "model": "Superb", "year": 2019, "engine_type": "diesel", "mileage": 44200, "vin": "TMBZZZ3V0KM356742" },
+    "parts_needed": [],
+    "resolution_time_hours": 1.0
+  },
+  {
+    "repair_id": "REP-0143",
+    "customer_description": "My car just died while I was driving on the motorway. No warning lights, just cut out completely.",
+    "fault_category": "electrical",
+    "urgency": "do-not-drive",
+    "resolution": "Crankshaft position sensor failed — engine management lost RPM signal and shut engine down. Sensor replaced and engine started immediately.",
+    "vehicle_data": { "make": "Mercedes-Benz", "model": "C-Class", "year": 2015, "engine_type": "petrol", "mileage": 118900, "vin": "WDD2050041F467843" },
+    "parts_needed": ["crankshaft position sensor"],
+    "resolution_time_hours": 1.5
+  },
+  {
+    "repair_id": "REP-0144",
+    "customer_description": "I can hear a buzzing sound from the dashboard, especially in hot weather. It comes and goes.",
+    "fault_category": "bodywork_accessories",
+    "urgency": "book-in",
+    "resolution": "Dashboard ventilation flap rattle at high temperature — plastic expansion. Flap re-secured with foam tape dampener.",
+    "vehicle_data": { "make": "Volkswagen", "model": "Polo", "year": 2019, "engine_type": "petrol", "mileage": 26400, "vin": "WVWZZZ6RZKM134544" },
+    "parts_needed": ["foam damping tape"],
+    "resolution_time_hours": 1.0
+  },
+  {
+    "repair_id": "REP-0145",
+    "customer_description": "The car seems to lose power after about 20 minutes of driving then recovers if I stop for a few minutes.",
+    "fault_category": "engine",
+    "urgency": "book-in",
+    "resolution": "Turbo actuator bearing failing at operating temperature — performance drops as bearing seizes. Turbocharger replaced.",
+    "vehicle_data": { "make": "Audi", "model": "A4", "year": 2016, "engine_type": "diesel", "mileage": 114500, "vin": "WAUZZZ8K7GA356845" },
+    "parts_needed": ["turbocharger"],
+    "resolution_time_hours": 6.0
+  },
+  {
+    "repair_id": "REP-0146",
+    "customer_description": "There's a creaking noise from the rear of the car specifically when reversing out of my driveway.",
+    "fault_category": "steering_suspension",
+    "urgency": "book-in",
+    "resolution": "Rear trailing arm bushes dried out and cracking under load reversal. Both rear trailing arm bushes replaced.",
+    "vehicle_data": { "make": "BMW", "model": "1 Series", "year": 2016, "engine_type": "diesel", "mileage": 87600, "vin": "WBA1N71080NM467946" },
+    "parts_needed": ["trailing arm bush rear x2"],
+    "resolution_time_hours": 3.0
+  },
+  {
+    "repair_id": "REP-0147",
+    "customer_description": "The car is idling at different speeds — sometimes high, sometimes normal. It seems inconsistent.",
+    "fault_category": "engine_management",
+    "urgency": "book-in",
+    "resolution": "IACV (idle air control valve) sticking intermittently. Valve removed, cleaned with carb cleaner, and recalibrated. Idle stabilised at 750 rpm.",
+    "vehicle_data": { "make": "Volkswagen", "model": "Golf", "year": 2013, "engine_type": "petrol", "mileage": 136700, "vin": "WVWZZZ1KZDM578947" },
+    "parts_needed": [],
+    "resolution_time_hours": 1.5
+  },
+  {
+    "repair_id": "REP-0148",
+    "customer_description": "There's oil on my driveway under the back of the engine. It's a definite drip, not just a smear.",
+    "fault_category": "engine",
+    "urgency": "book-in",
+    "resolution": "Rear crankshaft oil seal leaking. Gearbox removed to access seal. Seal replaced and gearbox refitted.",
+    "vehicle_data": { "make": "Skoda", "model": "Octavia", "year": 2015, "engine_type": "diesel", "mileage": 118400, "vin": "TMBZZZ1Z0FM690148" },
+    "parts_needed": ["rear crankshaft seal"],
+    "resolution_time_hours": 6.0
+  },
+  {
+    "repair_id": "REP-0149",
+    "customer_description": "My car is making a loud ticking noise that sounds like it's coming from the top of the engine. It's constant.",
+    "fault_category": "engine",
+    "urgency": "book-in",
+    "resolution": "Rocker arm on cylinder 2 worn and not properly seating. Rocker arm replaced and valve clearances set to spec.",
+    "vehicle_data": { "make": "Seat", "model": "Ibiza", "year": 2014, "engine_type": "petrol", "mileage": 103700, "vin": "VSSZZZ6J0EM801249" },
+    "parts_needed": ["rocker arm"],
+    "resolution_time_hours": 3.5
+  },
+  {
+    "repair_id": "REP-0150",
+    "customer_description": "The car feels like it's cutting out for a split second then recovering. It happens randomly while driving.",
+    "fault_category": "electrical",
+    "urgency": "book-in",
+    "resolution": "Intermittent main earth strap corrosion causing momentary ECU dropout. Earth strap replaced and all earth points cleaned.",
+    "vehicle_data": { "make": "Ford", "model": "Focus", "year": 2016, "engine_type": "petrol", "mileage": 79400, "vin": "WF0DXXGCDFHS912350" },
+    "parts_needed": ["earth strap"],
+    "resolution_time_hours": 2.0
+  },
+  {
+    "repair_id": "REP-0151",
+    "customer_description": "The steering wheel shakes when I brake from high speeds but is fine when just driving.",
+    "fault_category": "brakes",
+    "urgency": "book-in",
+    "resolution": "Brake disc thickness variation measured at 0.21mm — causing hydraulic pulsation. Both front discs and pads replaced.",
+    "vehicle_data": { "make": "Audi", "model": "A6", "year": 2017, "engine_type": "diesel", "mileage": 93400, "vin": "WAUZZZ4G7HN023451" },
+    "parts_needed": ["front brake disc x2", "front brake pad set"],
+    "resolution_time_hours": 2.5
+  },
+  {
+    "repair_id": "REP-0152",
+    "customer_description": "The car is extremely hard to start in very cold weather and the battery warning comes on briefly.",
+    "fault_category": "electrical",
+    "urgency": "book-in",
+    "resolution": "Battery cold crank performance below spec (240CCA measured vs 450CCA rated). Battery replaced. Glow plugs also tested — all within spec.",
+    "vehicle_data": { "make": "Volkswagen", "model": "Amarok", "year": 2016, "engine_type": "diesel", "mileage": 128400, "vin": "WV1ZZZ2HZGM134552" },
+    "parts_needed": ["12V battery 95Ah 850CCA"],
+    "resolution_time_hours": 1.5
+  },
+  {
+    "repair_id": "REP-0153",
+    "customer_description": "The climate control seems to be getting the temperature in the car completely wrong. It's either freezing or boiling.",
+    "fault_category": "hvac",
+    "urgency": "book-in",
+    "resolution": "Interior temperature sensor faulty — reading 42°C in 18°C ambient. Sensor replaced and climate control calibrated.",
+    "vehicle_data": { "make": "Mercedes-Benz", "model": "GLC", "year": 2018, "engine_type": "diesel", "mileage": 51200, "vin": "WDC2539041J245653" },
+    "parts_needed": ["interior temperature sensor"],
+    "resolution_time_hours": 1.5
+  },
+  {
+    "repair_id": "REP-0154",
+    "customer_description": "There's a scraping sound from the front of the car when I steer sharply, like into a parking space.",
+    "fault_category": "steering_suspension",
+    "urgency": "book-in",
+    "resolution": "Wheel arch liner loose on nearside and contacting tyre on full lock. Liner re-clipped and two missing fasteners replaced.",
+    "vehicle_data": { "make": "Skoda", "model": "Kamiq", "year": 2020, "engine_type": "petrol", "mileage": 17400, "vin": "TMBJJ7NU0LM356854" },
+    "parts_needed": ["wheel arch liner clip x2"],
+    "resolution_time_hours": 0.5
+  },
+  {
+    "repair_id": "REP-0155",
+    "customer_description": "The car is pulling to one side when accelerating hard but not under normal driving.",
+    "fault_category": "steering_suspension",
+    "urgency": "book-in",
+    "resolution": "Nearside front driveshaft inner CV joint worn — allowing torque steer under hard acceleration. Driveshaft replaced.",
+    "vehicle_data": { "make": "BMW", "model": "4 Series", "year": 2017, "engine_type": "petrol", "mileage": 73400, "vin": "WBA4A9C57HD801255" },
+    "parts_needed": ["driveshaft front left"],
+    "resolution_time_hours": 2.5
+  },
+  {
+    "repair_id": "REP-0156",
+    "customer_description": "My car is very loud when I start the engine, and the noise reduces to normal after a few seconds.",
+    "fault_category": "exhaust",
+    "urgency": "book-in",
+    "resolution": "Exhaust downpipe to cat gasket perished — blowing on cold start before expanding to seal. Gasket replaced.",
+    "vehicle_data": { "make": "Audi", "model": "A3", "year": 2015, "engine_type": "petrol", "mileage": 88700, "vin": "WAUZZZ8P7FA467956" },
+    "parts_needed": ["downpipe gasket"],
+    "resolution_time_hours": 1.5
+  },
+  {
+    "repair_id": "REP-0157",
+    "customer_description": "One tyre is wearing on the inside edge much faster than the rest. I can see the difference clearly.",
+    "fault_category": "tyres",
+    "urgency": "book-in",
+    "resolution": "Front left camber out of spec at -2.8° (max -1.5°). Camber bolt adjusted and alignment confirmed. Tyre replaced due to wear.",
+    "vehicle_data": { "make": "Volkswagen", "model": "Golf", "year": 2018, "engine_type": "petrol", "mileage": 61300, "vin": "WVWZZZ1KZJM578957" },
+    "parts_needed": ["tyre 205/55 R16"],
+    "resolution_time_hours": 2.0
+  },
+  {
+    "repair_id": "REP-0158",
+    "customer_description": "The car's automatic start-stop system stopped working. The button light is on but the feature doesn't engage.",
+    "fault_category": "electrical",
+    "urgency": "book-in",
+    "resolution": "Battery state of health below threshold required for stop-start operation (72% SOH). Battery replaced — stop-start function restored.",
+    "vehicle_data": { "make": "Skoda", "model": "Octavia", "year": 2019, "engine_type": "diesel", "mileage": 48700, "vin": "TMBZZZ1Z0KM690158" },
+    "parts_needed": ["AGM battery 70Ah"],
+    "resolution_time_hours": 1.0
+  },
+  {
+    "repair_id": "REP-0159",
+    "customer_description": "The car is juddering under braking from high speed on the motorway, almost like the road surface is bumpy.",
+    "fault_category": "brakes",
+    "urgency": "book-in",
+    "resolution": "Rear brake discs with hard spots from previous overheating event. Both rear discs and pads replaced.",
+    "vehicle_data": { "make": "Ford", "model": "Edge", "year": 2018, "engine_type": "diesel", "mileage": 72400, "vin": "WF0DXXTTGDJHS356859" },
+    "parts_needed": ["rear brake disc x2", "rear brake pad set"],
+    "resolution_time_hours": 2.5
+  },
+  {
+    "repair_id": "REP-0160",
+    "customer_description": "The car has a slight pull to the right on a flat road. I've checked the tyre pressures and they're all correct.",
+    "fault_category": "steering_suspension",
+    "urgency": "book-in",
+    "resolution": "Toe-out on front left measured at 2mm deviation. Four-wheel alignment corrected and road test confirmed straight tracking.",
+    "vehicle_data": { "make": "Mercedes-Benz", "model": "B-Class", "year": 2019, "engine_type": "petrol", "mileage": 38700, "vin": "WDD2462031K801260" },
+    "parts_needed": [],
+    "resolution_time_hours": 1.0
+  },
+  {
+    "repair_id": "REP-0161",
+    "customer_description": "My car is leaking green liquid from under the front. I noticed it in a car park.",
+    "fault_category": "cooling",
+    "urgency": "drive-to-nearest",
+    "resolution": "Radiator bottom hose split at clamp. Hose and clamp replaced and system refilled with OAT green coolant.",
+    "vehicle_data": { "make": "Audi", "model": "Q3", "year": 2016, "engine_type": "diesel", "mileage": 84300, "vin": "WAUZZZ8U7GA578961" },
+    "parts_needed": ["bottom radiator hose", "hose clamp", "coolant 3L"],
+    "resolution_time_hours": 2.0
+  },
+  {
+    "repair_id": "REP-0162",
+    "customer_description": "The car emits a smell of burning rubber when I have been driving on the motorway for a while.",
+    "fault_category": "brakes",
+    "urgency": "drive-to-nearest",
+    "resolution": "Rear offside brake pad dragging on disc — caliper guide pin partially seized. Pin extracted, cleaned, and lubricated. Disc surface inspected — serviceable.",
+    "vehicle_data": { "make": "Volkswagen", "model": "Touareg", "year": 2017, "engine_type": "diesel", "mileage": 87400, "vin": "WVGZZZ7PZHM690162" },
+    "parts_needed": ["caliper guide pin kit"],
+    "resolution_time_hours": 1.5
+  },
+  {
+    "repair_id": "REP-0163",
+    "customer_description": "There's a rattling noise from the glovebox area when I go over rough roads.",
+    "fault_category": "bodywork_accessories",
+    "urgency": "book-in",
+    "resolution": "Glovebox latch not closing fully — latch spring weak. Latch assembly replaced.",
+    "vehicle_data": { "make": "Seat", "model": "Ibiza", "year": 2018, "engine_type": "petrol", "mileage": 39400, "vin": "VSSZZZ6J0JM801263" },
+    "parts_needed": ["glovebox latch assembly"],
+    "resolution_time_hours": 0.5
+  },
+  {
+    "repair_id": "REP-0164",
+    "customer_description": "The car is very difficult to steer in tight car parks. I need a lot of effort to turn the wheel.",
+    "fault_category": "steering_suspension",
+    "urgency": "book-in",
+    "resolution": "Power steering pump pressure low. Pump replaced and steering effort confirmed normal through full lock.",
+    "vehicle_data": { "make": "BMW", "model": "X5", "year": 2014, "engine_type": "diesel", "mileage": 148700, "vin": "5UXKR0C57E0A23464" },
+    "parts_needed": ["power steering pump", "power steering fluid 1L"],
+    "resolution_time_hours": 3.5
+  },
+  {
+    "repair_id": "REP-0165",
+    "customer_description": "There's smoke coming from the engine compartment. It's white and thin. The car runs fine.",
+    "fault_category": "engine",
+    "urgency": "drive-to-nearest",
+    "resolution": "Coolant dripping onto turbo heat shield producing steam. Upper coolant elbow cracked. Elbow replaced.",
+    "vehicle_data": { "make": "Skoda", "model": "Kodiaq", "year": 2019, "engine_type": "diesel", "mileage": 53700, "vin": "TMBJJ7NS0KM023465" },
+    "parts_needed": ["coolant elbow", "coolant 1L"],
+    "resolution_time_hours": 1.5
+  },
+  {
+    "repair_id": "REP-0166",
+    "customer_description": "The car makes a clunking sound from the rear when I go over speed bumps slowly.",
+    "fault_category": "steering_suspension",
+    "urgency": "book-in",
+    "resolution": "Rear bump stops deteriorated and disintegrated. Both rear bump stops replaced.",
+    "vehicle_data": { "make": "Volkswagen", "model": "Passat", "year": 2016, "engine_type": "diesel", "mileage": 104700, "vin": "WVWZZZ3CZGM134566" },
+    "parts_needed": ["bump stop rear x2"],
+    "resolution_time_hours": 1.5
+  },
+  {
+    "repair_id": "REP-0167",
+    "customer_description": "My car feels very sluggish in the morning but comes alive after 10 minutes of driving.",
+    "fault_category": "engine_management",
+    "urgency": "book-in",
+    "resolution": "MAF sensor contaminated causing inaccurate airflow reading on cold start. MAF sensor replaced and cold start fuelling confirmed normal.",
+    "vehicle_data": { "make": "Audi", "model": "A5", "year": 2017, "engine_type": "diesel", "mileage": 87300, "vin": "WAUZZZ8T7HA245667" },
+    "parts_needed": ["mass airflow sensor"],
+    "resolution_time_hours": 1.5
+  },
+  {
+    "repair_id": "REP-0168",
+    "customer_description": "There's a knocking from the boot area when I drive on bumpy roads. Nothing is loose inside.",
+    "fault_category": "bodywork_accessories",
+    "urgency": "book-in",
+    "resolution": "Boot floor trim loose — two plastic retaining clips missing. Trim re-secured with replacement clips.",
+    "vehicle_data": { "make": "Ford", "model": "Focus", "year": 2020, "engine_type": "petrol", "mileage": 14700, "vin": "WF0DXXGCFLHS356868" },
+    "parts_needed": ["boot trim clip x2"],
+    "resolution_time_hours": 0.5
+  },
+  {
+    "repair_id": "REP-0169",
+    "customer_description": "The car is smoking from the exhaust when I accelerate and has noticeably less power than usual.",
+    "fault_category": "engine_management",
+    "urgency": "drive-to-nearest",
+    "resolution": "EGR valve stuck open causing excessive exhaust gas recirculation and power loss. EGR valve replaced and DPF inspected — no blockage.",
+    "vehicle_data": { "make": "Volkswagen", "model": "Golf", "year": 2016, "engine_type": "diesel", "mileage": 97800, "vin": "WVWZZZ1KZGM467969" },
+    "parts_needed": ["EGR valve"],
+    "resolution_time_hours": 2.5
+  },
+  {
+    "repair_id": "REP-0170",
+    "customer_description": "The car makes a loud grinding sound when reversing. It doesn't happen going forward.",
+    "fault_category": "transmission",
+    "urgency": "book-in",
+    "resolution": "Reverse gear idler shaft bearing worn causing grinding in reverse only. Gearbox disassembled and bearing replaced.",
+    "vehicle_data": { "make": "Skoda", "model": "Yeti", "year": 2014, "engine_type": "diesel", "mileage": 128700, "vin": "TMBJJ7NG0EM578870" },
+    "parts_needed": ["reverse idler bearing", "gearbox oil 75W-90 2L"],
+    "resolution_time_hours": 7.0
+  },
+  {
+    "repair_id": "REP-0171",
+    "customer_description": "My car is losing power at high speed. It drives fine at town speeds but struggles on motorways.",
+    "fault_category": "fuel_system",
+    "urgency": "book-in",
+    "resolution": "Fuel filter partially blocked reducing flow under high demand. Filter replaced and full-throttle fuel pressure verified.",
+    "vehicle_data": { "make": "Mercedes-Benz", "model": "C-Class", "year": 2016, "engine_type": "diesel", "mileage": 109800, "vin": "WDD2050041G690171" },
+    "parts_needed": ["fuel filter"],
+    "resolution_time_hours": 1.5
+  },
+  {
+    "repair_id": "REP-0172",
+    "customer_description": "The car won't start at all. I get absolutely nothing when I turn the key — completely silent.",
+    "fault_category": "electrical",
+    "urgency": "do-not-drive",
+    "resolution": "Battery completely dead — 0V measured. Battery replaced. Cause of drain identified as interior light left on.",
+    "vehicle_data": { "make": "BMW", "model": "1 Series", "year": 2017, "engine_type": "petrol", "mileage": 58400, "vin": "WBA1N71080HM801272" },
+    "parts_needed": ["12V battery 70Ah"],
+    "resolution_time_hours": 1.0
+  },
+  {
+    "repair_id": "REP-0173",
+    "customer_description": "There's a loud boom when I hit bigger potholes or kerb drops. More than I think is normal.",
+    "fault_category": "steering_suspension",
+    "urgency": "book-in",
+    "resolution": "Front nearside shock absorber top mount fractured. Mount replaced and suspension geometry checked.",
+    "vehicle_data": { "make": "Audi", "model": "Q5", "year": 2016, "engine_type": "diesel", "mileage": 98700, "vin": "WAUZZZ8R7GA023473" },
+    "parts_needed": ["shock absorber top mount front left"],
+    "resolution_time_hours": 2.5
+  },
+  {
+    "repair_id": "REP-0174",
+    "customer_description": "There's moisture and condensation inside one of my headlights. The beam seems dimmer on that side.",
+    "fault_category": "electrical",
+    "urgency": "book-in",
+    "resolution": "Headlight lens seal failed allowing moisture ingress. Headlight unit replaced as sealed assembly.",
+    "vehicle_data": { "make": "Volkswagen", "model": "Polo", "year": 2017, "engine_type": "petrol", "mileage": 47200, "vin": "WVWZZZ6RZHM134574" },
+    "parts_needed": ["headlight unit offside"],
+    "resolution_time_hours": 1.5
+  },
+  {
+    "repair_id": "REP-0175",
+    "customer_description": "The car made a loud crack sound when I went around a roundabout at normal speed. Now the handling feels odd.",
+    "fault_category": "steering_suspension",
+    "urgency": "do-not-drive",
+    "resolution": "Front nearside lower ball joint failed — catastrophic separation. Ball joint replaced and vehicle alignment checked.",
+    "vehicle_data": { "make": "Seat", "model": "Leon", "year": 2014, "engine_type": "petrol", "mileage": 133200, "vin": "VSSZZZ5FZEM467875" },
+    "parts_needed": ["lower ball joint front left"],
+    "resolution_time_hours": 3.0
+  },
+  {
+    "repair_id": "REP-0176",
+    "customer_description": "My car makes a deep rumbling when I corner at speed. It gets louder the faster I corner.",
+    "fault_category": "steering_suspension",
+    "urgency": "book-in",
+    "resolution": "Front left wheel bearing worn — noise increases under lateral load in left-hand bends. Bearing replaced.",
+    "vehicle_data": { "make": "BMW", "model": "3 Series", "year": 2018, "engine_type": "diesel", "mileage": 74300, "vin": "WBA8A9C57JD578976" },
+    "parts_needed": ["front wheel bearing left"],
+    "resolution_time_hours": 2.5
+  },
+  {
+    "repair_id": "REP-0177",
+    "customer_description": "My electric vehicle isn't charging properly. It says it's charging but the level barely increases overnight.",
+    "fault_category": "electrical",
+    "urgency": "book-in",
+    "resolution": "On-board charger module fault — charging at 0.8kW instead of 7.2kW. OBC module replaced and charge rate confirmed.",
+    "vehicle_data": { "make": "Volkswagen", "model": "ID.3", "year": 2021, "engine_type": "electric", "mileage": 18400, "vin": "WVWZZZE1ZMP012477" },
+    "parts_needed": ["on-board charger module"],
+    "resolution_time_hours": 4.0
+  },
+  {
+    "repair_id": "REP-0178",
+    "customer_description": "The electric car's range seems much lower than it used to be. I'm not getting anywhere near the expected range.",
+    "fault_category": "electrical",
+    "urgency": "book-in",
+    "resolution": "Battery health test showed degradation to 78% capacity — below 80% warranty threshold. High voltage battery pack replaced under warranty.",
+    "vehicle_data": { "make": "Audi", "model": "e-tron", "year": 2020, "engine_type": "electric", "mileage": 54700, "vin": "WAUZZZGE7LB023478" },
+    "parts_needed": ["HV battery pack (warranty replacement)"],
+    "resolution_time_hours": 8.0
+  },
+  {
+    "repair_id": "REP-0179",
+    "customer_description": "My electric car makes a grinding noise from the front when decelerating using regenerative braking.",
+    "fault_category": "brakes",
+    "urgency": "book-in",
+    "resolution": "Front brake discs heavily corroded from underuse (regen braking reduces mechanical brake use). Discs and pads replaced and brake regen balance recalibrated.",
+    "vehicle_data": { "make": "Skoda", "model": "Enyaq", "year": 2021, "engine_type": "electric", "mileage": 22300, "vin": "TMBJJ9NS1MB134579" },
+    "parts_needed": ["front brake disc x2", "front brake pad set"],
+    "resolution_time_hours": 2.5
+  },
+  {
+    "repair_id": "REP-0180",
+    "customer_description": "The car's touchscreen is completely frozen and none of the buttons respond. I can't control the climate or sat nav.",
+    "fault_category": "electrical",
+    "urgency": "book-in",
+    "resolution": "Infotainment module memory full causing system freeze. Hard reset performed and software updated to latest version.",
+    "vehicle_data": { "make": "Mercedes-Benz", "model": "EQA", "year": 2022, "engine_type": "electric", "mileage": 11200, "vin": "WDD3070081K245680" },
+    "parts_needed": [],
+    "resolution_time_hours": 1.0
+  },
+  {
+    "repair_id": "REP-0181",
+    "customer_description": "The car is making a horrible loud squealing noise when I turn at low speed. It's very embarrassing in car parks.",
+    "fault_category": "steering_suspension",
+    "urgency": "book-in",
+    "resolution": "Power steering rack gaiter split and dry — rack inner bush squealing through lack of lubrication. Gaiter replaced and rack lubricated.",
+    "vehicle_data": { "make": "Ford", "model": "Kuga", "year": 2017, "engine_type": "diesel", "mileage": 79700, "vin": "WF0DXXGCDHHS467881" },
+    "parts_needed": ["steering rack gaiter"],
+    "resolution_time_hours": 2.0
+  },
+  {
+    "repair_id": "REP-0182",
+    "customer_description": "There's a whistling noise from the door at motorway speeds. It sounds like air is getting in.",
+    "fault_category": "bodywork_accessories",
+    "urgency": "book-in",
+    "resolution": "Offside rear door weather seal partially detached. Seal reglued and smoke pencil test confirmed no air leaks.",
+    "vehicle_data": { "make": "Volkswagen", "model": "Arteon", "year": 2019, "engine_type": "petrol", "mileage": 38700, "vin": "WVWZZZ3HZKM578982" },
+    "parts_needed": ["door seal adhesive"],
+    "resolution_time_hours": 1.0
+  },
+  {
+    "repair_id": "REP-0183",
+    "customer_description": "The car is smoking and there's a burning oil smell. The smoke is coming from the side of the engine.",
+    "fault_category": "engine",
+    "urgency": "do-not-drive",
+    "resolution": "Oil cooler housing O-ring seal failed — oil spraying onto exhaust. O-ring replaced and oil level topped up.",
+    "vehicle_data": { "make": "BMW", "model": "5 Series", "year": 2016, "engine_type": "diesel", "mileage": 118700, "vin": "WBA5A7C54GD690183" },
+    "parts_needed": ["oil cooler O-ring", "engine oil 5W-30 1L"],
+    "resolution_time_hours": 3.0
+  },
+  {
+    "repair_id": "REP-0184",
+    "customer_description": "I can hear a rattling from the rear passenger area when driving on rough roads. It's inconsistent.",
+    "fault_category": "bodywork_accessories",
+    "urgency": "book-in",
+    "resolution": "Rear parcel shelf retaining clip loose — shelf vibrating against boot trim. Clip replaced.",
+    "vehicle_data": { "make": "Skoda", "model": "Fabia", "year": 2017, "engine_type": "petrol", "mileage": 51200, "vin": "TMBZZZ6Y0HM801284" },
+    "parts_needed": ["parcel shelf clip"],
+    "resolution_time_hours": 0.5
+  },
+  {
+    "repair_id": "REP-0185",
+    "customer_description": "The car is shaking badly at idle when the air conditioning is switched on. It stops if I turn the AC off.",
+    "fault_category": "hvac",
+    "urgency": "book-in",
+    "resolution": "AC compressor clutch dragging — excessive load on engine at idle. Compressor replaced and idle speed confirmed stable at 750 rpm with AC on.",
+    "vehicle_data": { "make": "Seat", "model": "Alhambra", "year": 2016, "engine_type": "petrol", "mileage": 98700, "vin": "VSSZZZ7N0GG134585" },
+    "parts_needed": ["AC compressor"],
+    "resolution_time_hours": 4.0
+  },
+  {
+    "repair_id": "REP-0186",
+    "customer_description": "The car's automatic gearbox is not engaging drive properly. When I put it in D it doesn't immediately move off.",
+    "fault_category": "transmission",
+    "urgency": "book-in",
+    "resolution": "ATF fluid level critically low causing delay in clutch pack engagement. Fluid topped up and transmission inspected for leak — minor pan gasket seep found. Pan gasket replaced.",
+    "vehicle_data": { "make": "Audi", "model": "Q7", "year": 2017, "engine_type": "diesel", "mileage": 107300, "vin": "WAUZZZ4M7HD245686" },
+    "parts_needed": ["ATF fluid 2L", "transmission pan gasket"],
+    "resolution_time_hours": 2.0
+  },
+  {
+    "repair_id": "REP-0187",
+    "customer_description": "My car has a faint clicking that appears every time I press the accelerator from idle. Just once per press.",
+    "fault_category": "engine_management",
+    "urgency": "book-in",
+    "resolution": "Throttle actuator cable slightly misrouted causing single click at initial movement. Cable rerouted correctly and noise eliminated.",
+    "vehicle_data": { "make": "Volkswagen", "model": "Golf", "year": 2014, "engine_type": "petrol", "mileage": 112700, "vin": "WVWZZZ1KZEM690187" },
+    "parts_needed": [],
+    "resolution_time_hours": 0.5
+  },
+  {
+    "repair_id": "REP-0188",
+    "customer_description": "I can smell a faint whiff of petrol occasionally when idling, not all the time.",
+    "fault_category": "fuel_system",
+    "urgency": "book-in",
+    "resolution": "Charcoal canister purge valve faulty — not closing correctly allowing fuel vapour to enter intake. Valve replaced.",
+    "vehicle_data": { "make": "Ford", "model": "Fiesta", "year": 2018, "engine_type": "petrol", "mileage": 41300, "vin": "WF0DXXGCDJHS245888" },
+    "parts_needed": ["purge valve"],
+    "resolution_time_hours": 1.0
+  },
+  {
+    "repair_id": "REP-0189",
+    "customer_description": "The car has very low power and black smoke is coming from the exhaust under hard acceleration.",
+    "fault_category": "engine_management",
+    "urgency": "book-in",
+    "resolution": "Fuel injector on cylinder 1 delivering excessive fuel — stuck partially open. Injector replaced and all others flow tested.",
+    "vehicle_data": { "make": "Skoda", "model": "Superb", "year": 2017, "engine_type": "diesel", "mileage": 107800, "vin": "TMBZZZ3V0HM578989" },
+    "parts_needed": ["fuel injector"],
+    "resolution_time_hours": 3.5
+  },
+  {
+    "repair_id": "REP-0190",
+    "customer_description": "My car's wipers are leaving a smear on one side of the windscreen even after I replaced the blades.",
+    "fault_category": "bodywork_accessories",
+    "urgency": "book-in",
+    "resolution": "Wiper arm bent causing incorrect blade contact angle on nearside. Arm replaced and wiper sweep area checked.",
+    "vehicle_data": { "make": "Mercedes-Benz", "model": "A-Class", "year": 2019, "engine_type": "petrol", "mileage": 29700, "vin": "WDD1770031K023490" },
+    "parts_needed": ["wiper arm nearside"],
+    "resolution_time_hours": 0.5
+  },
+  {
+    "repair_id": "REP-0191",
+    "customer_description": "The car has started pulling to one side when braking from normal road speeds. It was fine yesterday.",
+    "fault_category": "brakes",
+    "urgency": "drive-to-nearest",
+    "resolution": "Front offside brake hose internally collapsed — restricting fluid return. Hose replaced both front sides preventatively.",
+    "vehicle_data": { "make": "Audi", "model": "A4", "year": 2014, "engine_type": "diesel", "mileage": 128700, "vin": "WAUZZZ8K7EA245691" },
+    "parts_needed": ["brake hose front x2"],
+    "resolution_time_hours": 2.0
+  },
+  {
+    "repair_id": "REP-0192",
+    "customer_description": "I notice a strong vibration in the steering wheel that started suddenly today. The car is pulling to one side too.",
+    "fault_category": "tyres",
+    "urgency": "do-not-drive",
+    "resolution": "Front offside tyre blowout — complete tread separation at speed. Tyre replaced and spare returned to boot.",
+    "vehicle_data": { "make": "BMW", "model": "X3", "year": 2018, "engine_type": "diesel", "mileage": 67200, "vin": "WBA8Y91080NM356892" },
+    "parts_needed": ["tyre 245/50 R18"],
+    "resolution_time_hours": 1.0
+  },
+  {
+    "repair_id": "REP-0193",
+    "customer_description": "The car makes a grinding sound and feels like it's struggling to turn. The noise is worst at low speed.",
+    "fault_category": "steering_suspension",
+    "urgency": "drive-to-nearest",
+    "resolution": "Steering rack pinion bearing failed — stiff and grinding under load. Steering rack replaced as unit.",
+    "vehicle_data": { "make": "Volkswagen", "model": "Touran", "year": 2015, "engine_type": "diesel", "mileage": 124700, "vin": "WVGZZZ1T0FM467993" },
+    "parts_needed": ["steering rack assembly"],
+    "resolution_time_hours": 5.0
+  },
+  {
+    "repair_id": "REP-0194",
+    "customer_description": "One of my alloy wheels has a hairline crack. I noticed it when cleaning the car.",
+    "fault_category": "tyres",
+    "urgency": "do-not-drive",
+    "resolution": "Offside front alloy wheel crack confirmed by dye penetrant test — crack propagating from spoke to rim. Wheel replaced.",
+    "vehicle_data": { "make": "Mercedes-Benz", "model": "GLC", "year": 2019, "engine_type": "petrol", "mileage": 47200, "vin": "WDC2539041K134594" },
+    "parts_needed": ["alloy wheel 18 inch x1"],
+    "resolution_time_hours": 2.0
+  },
+  {
+    "repair_id": "REP-0195",
+    "customer_description": "The dashboard is showing a red oil can warning. The oil level looks okay when I check the dipstick.",
+    "fault_category": "engine",
+    "urgency": "do-not-drive",
+    "resolution": "Oil pressure switch faulty — indicating low pressure falsely. Switch replaced and oil pressure confirmed at 3.8 bar at 2000 rpm. Oil and filter changed as precaution.",
+    "vehicle_data": { "make": "Skoda", "model": "Octavia", "year": 2015, "engine_type": "diesel", "mileage": 108700, "vin": "TMBZZZ1Z0FM245695" },
+    "parts_needed": ["oil pressure switch", "engine oil 5W-30 5L", "oil filter"],
+    "resolution_time_hours": 1.5
+  },
+  {
+    "repair_id": "REP-0196",
+    "customer_description": "My car's heated seats stopped working on the passenger side. The driver side is fine.",
+    "fault_category": "electrical",
+    "urgency": "book-in",
+    "resolution": "Passenger seat heating element open circuit. Element replaced and seat temperature tested on all settings.",
+    "vehicle_data": { "make": "Audi", "model": "A6", "year": 2019, "engine_type": "diesel", "mileage": 44300, "vin": "WAUZZZ4G7KN356796" },
+    "parts_needed": ["seat heating element passenger"],
+    "resolution_time_hours": 2.5
+  },
+  {
+    "repair_id": "REP-0197",
+    "customer_description": "The car is very rough to drive over normal roads. Everything feels harsh and uncomfortable suddenly.",
+    "fault_category": "steering_suspension",
+    "urgency": "book-in",
+    "resolution": "Front nearside spring broken at lower coil — causing harsh ride and subtle drop in ride height. Spring replaced.",
+    "vehicle_data": { "make": "Ford", "model": "S-Max", "year": 2016, "engine_type": "diesel", "mileage": 111700, "vin": "WF0EXXGCEFHS467997" },
+    "parts_needed": ["front coil spring nearside"],
+    "resolution_time_hours": 2.5
+  },
+  {
+    "repair_id": "REP-0198",
+    "customer_description": "The car is making a sound like a playing card in bicycle spokes from the front wheel at low speed.",
+    "fault_category": "brakes",
+    "urgency": "book-in",
+    "resolution": "Front brake pad anti-squeal shim displaced and contacting disc. Shim repositioned and pad retaining pins lubricated.",
+    "vehicle_data": { "make": "Volkswagen", "model": "Golf", "year": 2019, "engine_type": "petrol", "mileage": 31400, "vin": "WVWZZZ1KZKM690198" },
+    "parts_needed": [],
+    "resolution_time_hours": 1.0
+  },
+  {
+    "repair_id": "REP-0199",
+    "customer_description": "My car is very difficult to get into gear. All the gears feel like I'm pushing through treacle.",
+    "fault_category": "transmission",
+    "urgency": "book-in",
+    "resolution": "Clutch hydraulic system air contamination causing incomplete disengagement. System bled and fluid replaced. Gear engagement smooth confirmed.",
+    "vehicle_data": { "make": "Seat", "model": "Cupra Formentor", "year": 2021, "engine_type": "petrol", "mileage": 18700, "vin": "VSSZZZ5F0MM801299" },
+    "parts_needed": ["brake/clutch fluid DOT4 0.5L"],
+    "resolution_time_hours": 1.5
+  },
+  {
+    "repair_id": "REP-0200",
+    "customer_description": "There's a loud knocking from the engine that started while I was on a long motorway drive. It gets worse under load.",
+    "fault_category": "engine",
+    "urgency": "do-not-drive",
+    "resolution": "Connecting rod bearing failure on cylinder 3 — audible knock under load. Engine oil found to be 2L below minimum due to undetected sump leak. Short engine replaced.",
+    "vehicle_data": { "make": "Audi", "model": "A4", "year": 2015, "engine_type": "diesel", "mileage": 168400, "vin": "WAUZZZ8K7FA690200" },
+    "parts_needed": ["remanufactured short engine", "engine oil 5W-30 5L", "oil filter", "sump gasket"],
+    "resolution_time_hours": 14.0
+  }
+]

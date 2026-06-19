@@ -1,0 +1,1384 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Triagem Agentic para Oficinas — Especificação do Sistema</title>
+<style>
+/* ============================================================
+   DESIGN TOKENS
+   Paleta: âmbar como luz de aviso automotivo + azul instrumento
+   ============================================================ */
+:root {
+  --ground:       #F6F4F0;
+  --surface:      #ECEAE5;
+  --surface-2:    #E2DFD8;
+  --text:         #1A1A26;
+  --muted:        #6B6A72;
+  --rule:         #CFCCC6;
+  --accent:       #C8780A;
+  --accent-pale:  #F8EDD6;
+  --accent-2:     #2C5B9E;
+  --accent-2p:    #D2DFF0;
+  --danger:       #A83228;
+  --danger-pale:  #FDECEA;
+  --safe:         #1A6640;
+  --safe-pale:    #D4EDE0;
+  --code-bg:      #18181E;
+  --code-text:    #E2DFD8;
+}
+
+/* ============================================================ RESET */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { font-size: 16px; scroll-behavior: smooth; }
+body {
+  background: var(--ground);
+  color: var(--text);
+  font-family: 'Segoe UI', system-ui, -apple-system, Arial, sans-serif;
+  line-height: 1.75;
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* ============================================================ NAV */
+.topnav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #111118;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  overflow-x: auto;
+  height: 46px;
+  -webkit-overflow-scrolling: touch;
+}
+.topnav::-webkit-scrollbar { display: none; }
+.topnav a {
+  color: #8A8996;
+  text-decoration: none;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  padding: 5px 10px;
+  border-radius: 4px;
+  white-space: nowrap;
+  transition: color 0.15s, background 0.15s;
+  flex-shrink: 0;
+}
+.topnav a:hover,
+.topnav a:focus-visible { color: #E2DFD8; background: rgba(255,255,255,0.07); outline: none; }
+.topnav .brand {
+  color: var(--accent);
+  font-weight: 800;
+  font-size: 0.75rem;
+  margin-right: 12px;
+  flex-shrink: 0;
+}
+.topnav .sep { color: #2E2E38; font-size: 0.7rem; flex-shrink: 0; }
+
+/* ============================================================ PAGE */
+.page { max-width: 800px; margin: 0 auto; padding: 0 28px 100px; }
+
+/* ============================================================ HERO */
+.hero {
+  padding: 72px 0 60px;
+  border-bottom: 1px solid var(--rule);
+}
+.hero-tag {
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 22px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.hero-tag::before {
+  content: '';
+  display: inline-block;
+  width: 28px;
+  height: 2px;
+  background: var(--accent);
+}
+.hero-title {
+  font-size: 2.75rem;
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.035em;
+  color: var(--text);
+  margin-bottom: 24px;
+  max-width: 640px;
+}
+.hero-title .accent { color: var(--accent); }
+.hero-desc {
+  font-size: 1.05rem;
+  color: var(--muted);
+  max-width: 560px;
+  line-height: 1.7;
+  margin-bottom: 32px;
+}
+.hero-meta {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.hero-meta-item {
+  font-size: 0.78rem;
+  color: var(--muted);
+  font-weight: 500;
+}
+.hero-meta-item strong {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 2px;
+}
+
+/* ============================================================ CHAPTERS */
+.chapter {
+  padding-top: 72px;
+  border-top: 1px solid var(--rule);
+  margin-top: 72px;
+}
+
+.ch-header {
+  position: relative;
+  margin-bottom: 36px;
+}
+.ch-num {
+  position: absolute;
+  right: -4px;
+  top: -16px;
+  font-size: 7rem;
+  font-weight: 900;
+  color: var(--accent);
+  opacity: 0.055;
+  line-height: 1;
+  pointer-events: none;
+  user-select: none;
+  letter-spacing: -0.05em;
+}
+.ch-eyebrow {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.ch-eyebrow::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--rule);
+  max-width: 120px;
+}
+.ch-title {
+  font-size: 1.875rem;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+  color: var(--text);
+}
+
+/* ============================================================ TYPOGRAPHY */
+.section-head {
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin: 44px 0 14px;
+  color: var(--text);
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--rule);
+}
+.subsection-head {
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin: 28px 0 10px;
+  color: var(--text);
+}
+p { margin-bottom: 16px; font-size: 0.975rem; }
+p:last-child { margin-bottom: 0; }
+ul, ol { margin: 12px 0 16px 20px; }
+li { margin-bottom: 6px; font-size: 0.975rem; }
+li:last-child { margin-bottom: 0; }
+
+/* ============================================================ TABLES */
+.table-wrap { overflow-x: auto; margin: 20px 0; border-radius: 6px; border: 1px solid var(--rule); }
+table { width: 100%; border-collapse: collapse; font-size: 0.88rem; min-width: 400px; }
+thead th {
+  text-align: left;
+  font-size: 0.67rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--muted);
+  padding: 10px 16px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--rule);
+  white-space: nowrap;
+}
+td {
+  padding: 10px 16px;
+  border-bottom: 1px solid var(--rule);
+  vertical-align: top;
+  line-height: 1.55;
+}
+tbody tr:last-child td { border-bottom: none; }
+tbody tr:hover { background: rgba(0,0,0,0.018); }
+
+/* ============================================================ CODE */
+pre {
+  background: var(--code-bg);
+  color: var(--code-text);
+  padding: 20px 22px;
+  border-radius: 6px;
+  overflow-x: auto;
+  font-family: 'SF Mono', 'Fira Code', 'Consolas', 'Courier New', monospace;
+  font-size: 0.83rem;
+  line-height: 1.65;
+  margin: 20px 0;
+}
+code {
+  font-family: 'SF Mono', 'Fira Code', 'Consolas', 'Courier New', monospace;
+  font-size: 0.84em;
+  background: var(--surface);
+  padding: 2px 6px;
+  border-radius: 3px;
+  color: var(--accent-2);
+}
+pre code { background: none; padding: 0; color: inherit; font-size: inherit; }
+.code-label {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: -12px;
+  margin-top: 24px;
+}
+
+/* ============================================================ BADGES */
+.badge {
+  display: inline-block;
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  padding: 3px 8px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+.badge-danger  { background: var(--danger-pale); color: var(--danger); }
+.badge-warn    { background: var(--accent-pale); color: var(--accent); }
+.badge-safe    { background: var(--safe-pale); color: var(--safe); }
+.badge-info    { background: var(--accent-2p); color: var(--accent-2); }
+.badge-neutral { background: var(--surface-2); color: var(--muted); }
+
+/* ============================================================ CALLOUT */
+.callout {
+  padding: 14px 18px;
+  border-left: 3px solid var(--accent);
+  background: var(--accent-pale);
+  border-radius: 0 5px 5px 0;
+  margin: 20px 0;
+  font-size: 0.925rem;
+  line-height: 1.6;
+}
+.callout.info   { border-color: var(--accent-2); background: var(--accent-2p); }
+.callout.danger { border-color: var(--danger); background: var(--danger-pale); }
+.callout.safe   { border-color: var(--safe); background: var(--safe-pale); }
+
+/* ============================================================ BEFORE/AFTER */
+.value-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  overflow: hidden;
+  margin: 20px 0;
+}
+.vg-head {
+  padding: 10px 18px;
+  font-size: 0.67rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  background: var(--surface);
+  color: var(--muted);
+  border-bottom: 1px solid var(--rule);
+}
+.vg-head:first-child { border-right: 1px solid var(--rule); }
+.vg-item {
+  padding: 11px 18px;
+  border-bottom: 1px solid var(--rule);
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+.vg-item.before { border-right: 1px solid var(--rule); color: var(--muted); }
+.vg-item.after  { color: var(--text); }
+.vg-item:nth-last-child(-n+2) { border-bottom: none; }
+
+/* ============================================================ STATE STEPS */
+.state-list { display: flex; flex-direction: column; gap: 0; margin: 20px 0; }
+.state-item {
+  display: flex;
+  gap: 18px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--rule);
+  align-items: flex-start;
+}
+.state-item:last-child { border-bottom: none; }
+.state-marker {
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--surface);
+  border: 1.5px solid var(--rule);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: var(--muted);
+  letter-spacing: 0;
+  margin-top: 2px;
+}
+.state-marker.active { background: var(--accent); border-color: var(--accent); color: white; }
+.state-marker.api    { background: var(--accent-2); border-color: var(--accent-2); color: white; }
+.state-marker.ok     { background: var(--safe); border-color: var(--safe); color: white; }
+.state-marker.warn   { background: var(--danger); border-color: var(--danger); color: white; }
+.state-name {
+  font-size: 0.8rem;
+  font-weight: 700;
+  font-family: 'SF Mono', 'Consolas', monospace;
+  color: var(--accent-2);
+  margin-bottom: 2px;
+}
+.state-desc { font-size: 0.9rem; color: var(--text); line-height: 1.55; }
+
+/* ============================================================ TOOL CARDS */
+.tool-cards { display: flex; flex-direction: column; gap: 12px; margin: 20px 0; }
+.tool-card {
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  padding: 18px 20px;
+  background: white;
+}
+.tool-card-name {
+  font-family: 'SF Mono', 'Consolas', monospace;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--accent-2);
+  margin-bottom: 3px;
+}
+.tool-card-endpoint { font-size: 0.78rem; color: var(--muted); margin-bottom: 8px; }
+.tool-card-desc { font-size: 0.9rem; line-height: 1.55; }
+
+/* ============================================================ ARCH */
+.arch-diagram {
+  background: var(--code-bg);
+  border-radius: 8px;
+  padding: 24px 28px;
+  font-family: 'SF Mono', 'Fira Code', 'Consolas', monospace;
+  font-size: 0.825rem;
+  color: var(--code-text);
+  line-height: 2.1;
+  margin: 20px 0;
+  overflow-x: auto;
+}
+.arch-diagram .ch   { color: var(--accent); }
+.arch-diagram .api  { color: #7EC8E3; }
+.arch-diagram .arr  { color: #4A4A5A; }
+.arch-diagram .desc { color: #9E9DA6; }
+
+/* ============================================================ FLOWCHART */
+.flowchart-wrap {
+  display: flex;
+  justify-content: center;
+  overflow-x: auto;
+  padding: 32px 0;
+  background: white;
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  margin: 20px 0;
+}
+
+/* ============================================================ CHAT / PHONE (Aesthetic Risk) */
+.chat-section-intro {
+  background: var(--code-bg);
+  border-radius: 10px;
+  padding: 20px 24px;
+  margin-bottom: 32px;
+  font-size: 0.875rem;
+  color: #9E9DA6;
+  line-height: 1.65;
+  font-style: italic;
+  border-left: 3px solid var(--accent);
+}
+.chat-section-intro strong { color: var(--accent); font-style: normal; }
+
+.phone-scene {
+  display: flex;
+  justify-content: center;
+  margin: 32px 0;
+}
+.phone-frame {
+  width: 100%;
+  max-width: 360px;
+  background: #111118;
+  border-radius: 36px;
+  overflow: hidden;
+  box-shadow: 0 32px 64px rgba(0,0,0,0.35), 0 0 0 6px #1E1E28;
+}
+.phone-status {
+  background: #111118;
+  padding: 14px 22px 6px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #E2DFD8;
+}
+.phone-header {
+  background: #1A1A24;
+  padding: 10px 18px 12px;
+  text-align: center;
+  border-bottom: 1px solid #2A2A36;
+}
+.phone-header .contact-name { color: #E2DFD8; font-size: 0.875rem; font-weight: 600; margin-bottom: 2px; }
+.phone-header .contact-status { color: #5A5A6A; font-size: 0.72rem; }
+
+.chat-body {
+  background: #13131A;
+  padding: 14px 14px;
+  min-height: 360px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.chat-segment { display: flex; flex-direction: column; gap: 5px; margin-bottom: 8px; }
+.chat-who {
+  font-size: 0.6rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0 4px;
+  margin-bottom: 2px;
+}
+.chat-who.agent  { color: var(--accent); align-self: flex-start; }
+.chat-who.client { color: #5A5A6A; align-self: flex-end; }
+.bubble {
+  padding: 9px 13px;
+  border-radius: 17px;
+  font-size: 0.825rem;
+  line-height: 1.5;
+  max-width: 84%;
+}
+.bubble.agent {
+  background: #221C0E;
+  border: 1px solid rgba(200,120,10,0.25);
+  color: #D8C8A8;
+  align-self: flex-start;
+  border-bottom-left-radius: 4px;
+}
+.bubble.agent .hi { color: var(--accent); font-weight: 600; }
+.bubble.client {
+  background: #1E1E30;
+  color: #A8A6C0;
+  align-self: flex-end;
+  border-bottom-right-radius: 4px;
+}
+.bubble.tool-call {
+  background: #0E1824;
+  border: 1px solid rgba(44,91,158,0.35);
+  color: #7AADCC;
+  align-self: center;
+  text-align: center;
+  font-size: 0.75rem;
+  border-radius: 12px;
+  max-width: 95%;
+  font-family: 'SF Mono','Consolas', monospace;
+}
+.phone-footer {
+  background: #1A1A24;
+  padding: 10px 14px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  border-top: 1px solid #2A2A36;
+}
+.phone-input-bar {
+  flex: 1;
+  background: #2A2A38;
+  border-radius: 18px;
+  padding: 7px 14px;
+  font-size: 0.75rem;
+  color: #4A4A5A;
+  font-family: inherit;
+}
+.phone-send {
+  width: 30px; height: 30px;
+  background: var(--accent);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  color: white; font-size: 0.7rem;
+}
+
+/* ============================================================ OUTPUT BOX */
+.output-block {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-left: 3px solid var(--safe);
+  border-radius: 0 8px 8px 0;
+  padding: 20px 22px;
+  margin: 24px 0;
+}
+.output-block pre {
+  background: none;
+  padding: 0;
+  margin: 0;
+  color: var(--text);
+  font-size: 0.84rem;
+}
+.output-label {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--safe);
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.output-label::before {
+  content: '';
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  background: var(--safe);
+  flex-shrink: 0;
+}
+
+/* ============================================================ OPENAPI NOTE */
+.spec-note {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  padding: 16px 18px;
+  background: var(--accent-2p);
+  border: 1px solid rgba(44,91,158,0.2);
+  border-radius: 8px;
+  margin: 20px 0;
+}
+.spec-note-icon { color: var(--accent-2); font-size: 1.1rem; flex-shrink: 0; margin-top: 1px; }
+.spec-note-body { font-size: 0.9rem; line-height: 1.6; }
+.spec-note-body strong { color: var(--accent-2); }
+
+/* ============================================================ FOOTER */
+footer {
+  margin-top: 80px;
+  padding: 32px 0;
+  border-top: 2px solid var(--rule);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.footer-brand { font-size: 0.875rem; font-weight: 700; color: var(--accent); }
+.footer-desc  { font-size: 0.8rem; color: var(--muted); margin-top: 4px; }
+.footer-files { font-size: 0.78rem; color: var(--muted); text-align: right; line-height: 1.7; }
+.footer-files code { background: none; padding: 0; font-size: 0.78rem; color: var(--muted); }
+
+/* ============================================================ PRINT */
+@media print {
+  .topnav { display: none; }
+  .page { padding: 0 0 40px; max-width: 100%; }
+  .chapter { page-break-before: always; padding-top: 40px; margin-top: 0; }
+  .hero { padding: 24px 0 32px; }
+  .phone-frame { box-shadow: 0 0 0 1px #ccc; border-radius: 12px; }
+  pre { white-space: pre-wrap; font-size: 0.78rem; }
+  .ch-num { opacity: 0.035; }
+  .flowchart-wrap { break-inside: avoid; }
+}
+
+/* ============================================================ RESPONSIVE */
+@media (max-width: 640px) {
+  .hero-title { font-size: 2rem; }
+  .ch-title { font-size: 1.5rem; }
+  .ch-num { font-size: 5rem; }
+  .value-grid { grid-template-columns: 1fr; }
+  .vg-head:first-child { border-right: none; }
+  .vg-item.before { border-right: none; }
+  .vg-item:nth-last-child(-n+2) { border-bottom: 1px solid var(--rule); }
+  .vg-item:last-child { border-bottom: none; }
+  .hero-meta { flex-direction: column; gap: 12px; }
+}
+</style>
+</head>
+<body>
+
+<!-- ============================================================ NAV -->
+<nav class="topnav" aria-label="Seções do documento">
+  <span class="brand">TRIAGEM</span>
+  <span class="sep">|</span>
+  <a href="#visao">Visão Geral</a>
+  <a href="#diagnostico">Diagnóstico</a>
+  <a href="#decisoes">Decisões</a>
+  <a href="#codigo">Código</a>
+  <a href="#apis">APIs</a>
+  <a href="#conversa">Conversa</a>
+</nav>
+
+<div class="page">
+
+<!-- ============================================================ HERO -->
+<header class="hero" id="top">
+  <div class="hero-tag">Especificação do sistema</div>
+  <h1 class="hero-title">
+    Triagem <span class="accent">agentic</span><br>para oficinas mecânicas
+  </h1>
+  <p class="hero-desc">
+    Uma LLM que transforma a ligação "meu carro faz um barulho estranho" em um registro técnico pronto para o mecânico — com urgência avaliada, garagem sugerida e peças estimadas.
+  </p>
+  <div class="hero-meta">
+    <div class="hero-meta-item">
+      <strong>Versão</strong>
+      1.0
+    </div>
+    <div class="hero-meta-item">
+      <strong>Documentos</strong>
+      6 specs + OpenAPI 3.0
+    </div>
+    <div class="hero-meta-item">
+      <strong>Endpoints</strong>
+      GET /garages · GET /resolutions
+    </div>
+    <div class="hero-meta-item">
+      <strong>Datasets</strong>
+      garages-data.json · vehicle-repair-data.json
+    </div>
+  </div>
+</header>
+
+
+<!-- ============================================================ CH 0: VISÃO GERAL -->
+<section class="chapter" id="visao">
+  <div class="ch-header">
+    <div class="ch-num" aria-hidden="true">00</div>
+    <div class="ch-eyebrow">Capítulo 00</div>
+    <h2 class="ch-title">Visão executiva</h2>
+  </div>
+
+  <p>O projeto especifica um atendimento agentic para oficinas mecânicas. A proposta é usar uma LLM para conversar com o cliente em linguagem natural, entender o problema do veículo, avaliar risco, consultar dados de casos resolvidos e sugerir a garagem mais adequada.</p>
+
+  <p>A LLM não faz diagnóstico definitivo. Ela faz uma pré-triagem segura, explica o próximo passo para o cliente e entrega um resumo técnico para o atendente ou para o sistema da oficina.</p>
+
+  <h3 class="section-head">Fluxo do atendimento</h3>
+
+  <div class="state-list">
+    <div class="state-item">
+      <div class="state-marker active">1</div>
+      <div>
+        <div class="state-name">Contato inicial</div>
+        <div class="state-desc">O cliente liga ou envia mensagem para a oficina.</div>
+      </div>
+    </div>
+    <div class="state-item">
+      <div class="state-marker active">2</div>
+      <div>
+        <div class="state-name">Conversa natural</div>
+        <div class="state-desc">A LLM inicia a conversa e entende o relato em linguagem natural, fazendo perguntas curtas quando faltam dados sobre veículo, localização ou segurança.</div>
+      </div>
+    </div>
+    <div class="state-item">
+      <div class="state-marker api">3</div>
+      <div>
+        <div class="state-name">Consulta GET /resolutions</div>
+        <div class="state-desc">O agente busca casos históricos parecidos para estimar categoria, peças e tempo de resolução.</div>
+      </div>
+    </div>
+    <div class="state-item">
+      <div class="state-marker api">4</div>
+      <div>
+        <div class="state-name">Consulta GET /garages</div>
+        <div class="state-desc">O agente busca oficinas compatíveis com marca, cidade, especialidade e peças disponíveis.</div>
+      </div>
+    </div>
+    <div class="state-item">
+      <div class="state-marker ok">5</div>
+      <div>
+        <div class="state-name">Recomendação</div>
+        <div class="state-desc">O agente retorna urgência, orientação ao cliente, garagem sugerida e resumo técnico.</div>
+      </div>
+    </div>
+    <div class="state-item">
+      <div class="state-marker warn">!</div>
+      <div>
+        <div class="state-name">Handoff humano</div>
+        <div class="state-desc">Se houver risco, baixa confiança ou pedido do cliente, o agente transfere para atendente humano.</div>
+      </div>
+    </div>
+  </div>
+
+  <h3 class="section-head">Ferramentas do agente</h3>
+  <div class="tool-cards">
+    <div class="tool-card">
+      <div class="tool-card-name">search_resolutions</div>
+      <div class="tool-card-endpoint">→ GET /resolutions</div>
+      <div class="tool-card-desc">Busca casos históricos de reparo. Retorna urgência, categoria, peças usadas e tempo estimado com base em veículos e sintomas similares.</div>
+    </div>
+    <div class="tool-card">
+      <div class="tool-card-name">search_garages</div>
+      <div class="tool-card-endpoint">→ GET /garages</div>
+      <div class="tool-card-desc">Busca oficinas por cidade, marca atendida, especialidade técnica, peça e avaliação mínima.</div>
+    </div>
+  </div>
+
+  <h3 class="section-head">Valor entregue</h3>
+  <div class="value-grid">
+    <div class="vg-head">Antes</div>
+    <div class="vg-head">Depois</div>
+    <div class="vg-item before">Atendimento depende da experiência individual do atendente</div>
+    <div class="vg-item after">LLM conduz uma triagem consistente em linguagem natural</div>
+    <div class="vg-item before">Cliente descreve sintomas vagos e recebe resposta genérica</div>
+    <div class="vg-item after">Cliente recebe orientação clara e segura</div>
+    <div class="vg-item before">Oficina perde tempo com encaminhamento errado</div>
+    <div class="vg-item after">Sistema sugere garagem e especialidade adequadas</div>
+    <div class="vg-item before">Técnico começa sem contexto</div>
+    <div class="vg-item after">Técnico recebe resumo estruturado da conversa</div>
+    <div class="vg-item before">Gestão tem poucos dados sobre demanda</div>
+    <div class="vg-item after">Conversas geram dados para medir problemas, gargalos e conversão</div>
+  </div>
+</section>
+
+
+<!-- ============================================================ CH 1: DIAGNÓSTICO -->
+<section class="chapter" id="diagnostico">
+  <div class="ch-header">
+    <div class="ch-num" aria-hidden="true">01</div>
+    <div class="ch-eyebrow">Capítulo 01 · specs/01-diagnostico-com-cliente.md</div>
+    <h2 class="ch-title">Como fazer o diagnóstico com o cliente</h2>
+  </div>
+
+  <p>O objetivo é transformar uma ligação geralmente subjetiva — "meu carro está fazendo um barulho estranho" — em uma conversa agentic guiada por LLM que gere um registro técnico padronizado.</p>
+
+  <h3 class="section-head">Dados que o agente coleta</h3>
+  <p>O agente coleta apenas o necessário para consultar os arquivos em <code>../database/</code>. Nenhum modelo novo de cliente, contato, placa, agenda ou ordem de serviço é criado nesta etapa.</p>
+
+  <h4 class="subsection-head">Alinhados a vehicle-repair-data.json</h4>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Campo</th><th>Exemplo</th><th>Motivo</th></tr></thead>
+      <tbody>
+        <tr><td><code>customer_description</code></td><td>Grinding noise when I press the brakes</td><td>Busca textual em <code>GET /resolutions?q=</code></td></tr>
+        <tr><td><code>vehicle_data.make</code></td><td>Volkswagen</td><td>Filtro <code>make</code> em resoluções e <code>brand</code> em garagens</td></tr>
+        <tr><td><code>vehicle_data.model</code></td><td>Golf</td><td>Filtro <code>model</code> em resoluções</td></tr>
+        <tr><td><code>vehicle_data.year</code></td><td>2018</td><td>Comparação com casos históricos</td></tr>
+        <tr><td><code>vehicle_data.engine_type</code></td><td>petrol</td><td>Filtro <code>engine_type</code> em resoluções</td></tr>
+        <tr><td><code>vehicle_data.mileage</code></td><td>62400</td><td>Comparação com casos históricos</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h4 class="subsection-head">Alinhados a garages-data.json</h4>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Campo</th><th>Exemplo</th><th>Motivo</th></tr></thead>
+      <tbody>
+        <tr><td><code>country</code></td><td>UK</td><td>Filtro de garagem</td></tr>
+        <tr><td><code>city</code></td><td>London</td><td>Filtro de garagem</td></tr>
+        <tr><td><code>supported_brands</code> via <code>brand</code></td><td>Volkswagen</td><td>Garagens que atendem a marca</td></tr>
+        <tr><td><code>specialisms</code> via <code>specialism</code></td><td>brakes</td><td>Garagens com a especialidade inferida</td></tr>
+        <tr><td><code>serviceable_parts</code> via <code>part</code></td><td>front brake pads</td><td>Garagens que atendem a peça provável</td></tr>
+        <tr><td><code>certified_ev</code></td><td>true</td><td>Garagens certificadas para elétricos</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3 class="section-head">Exemplo de conversa guiada</h3>
+  <pre>Cliente: Meu carro faz um barulho horrivel quando eu freio.
+
+Agente:  Entendi. Isso pode ser importante para sua seguranca.
+         O pedal do freio continua respondendo normalmente?
+         E esse barulho parece metal raspando?
+
+Cliente: Sim, parece metal raspando.
+
+Agente:  Certo. Voce esta em um local seguro agora?
+         Se o pedal estiver baixo, vibrando muito ou o carro
+         demorar para parar, recomendo nao continuar dirigindo.</pre>
+
+  <h3 class="section-head">Classificação de urgência</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Urgência</th><th>Critérios</th><th>Ação recomendada</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><span class="badge badge-danger">do-not-drive</span></td>
+          <td>Freio sem resposta, fumaça, vazamento forte, superaquecimento, luz de óleo, cheiro de combustível</td>
+          <td>Orientar parada segura e guincho</td>
+        </tr>
+        <tr>
+          <td><span class="badge badge-warn">drive-to-nearest</span></td>
+          <td>Barulho forte em freio/câmbio/motor, luz de bateria, vazamento moderado</td>
+          <td>Levar com cautela à oficina mais próxima</td>
+        </tr>
+        <tr>
+          <td><span class="badge badge-safe">book-in</span></td>
+          <td>Luz amarela, barulho leve, revisão, problema intermitente</td>
+          <td>Agendar diagnóstico</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3 class="section-head">Categorias de falha</h3>
+  <p>O agente deve mapear a conversa para uma das categorias presentes em <code>vehicle-repair-data.json</code>:</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Categoria</th><th>Categoria</th><th>Categoria</th></tr></thead>
+      <tbody>
+        <tr><td><code>brakes</code></td><td><code>electrical</code></td><td><code>cooling</code></td></tr>
+        <tr><td><code>engine_management</code></td><td><code>engine</code></td><td><code>steering_suspension</code></td></tr>
+        <tr><td><code>transmission</code></td><td><code>hvac</code></td><td><code>tyres</code></td></tr>
+        <tr><td><code>emissions</code></td><td><code>fuel_system</code></td><td><code>bodywork_accessories</code></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3 class="section-head">Resultado esperado</h3>
+  <pre>Cliente relata perda de forca em subidas, luz de injecao acesa e aumento
+de consumo ha 3 dias. Veiculo roda mas apresenta falhas intermitentes.
+
+Urgencia:           book-in
+Categoria provavel: engine_management
+Casos similares:    /resolutions indicam mass airflow sensor, vacuum hose, spark plug
+Garagem:            /garages com specialisms em engine_management ou diagnostics</pre>
+</section>
+
+
+<!-- ============================================================ CH 2: DECISÕES -->
+<section class="chapter" id="decisoes">
+  <div class="ch-header">
+    <div class="ch-num" aria-hidden="true">02</div>
+    <div class="ch-eyebrow">Capítulo 02 · specs/02-arvore-de-decisoes.md</div>
+    <h2 class="ch-title">Árvore de decisões agentic</h2>
+  </div>
+
+  <p>A árvore de decisões funciona como política interna do agente LLM: orienta quais riscos verificar, quando perguntar mais, quando chamar ferramentas e quando fazer handoff para humano. Ela não é apresentada ao cliente como formulário.</p>
+
+  <h3 class="section-head">Fluxo macro</h3>
+  <div class="flowchart-wrap">
+    <svg viewBox="0 0 560 740" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:520px;display:block;margin:0 auto" role="img" aria-label="Fluxograma de decisões do agente">
+      <defs>
+        <marker id="arrowh" markerWidth="8" markerHeight="6" refX="7.5" refY="3" orient="auto">
+          <polygon points="0 0, 8 3, 0 6" fill="#9E9DA6"/>
+        </marker>
+      </defs>
+
+      <!-- CONNECTORS -->
+      <line x1="280" y1="50" x2="280" y2="90" stroke="#CFCCC6" stroke-width="1.5" marker-end="url(#arrowh)"/>
+      <line x1="280" y1="130" x2="280" y2="154" stroke="#CFCCC6" stroke-width="1.5" marker-end="url(#arrowh)"/>
+      <!-- C → D (Sim, right) -->
+      <line x1="348" y1="182" x2="404" y2="182" stroke="#CFCCC6" stroke-width="1.5" marker-end="url(#arrowh)"/>
+      <text x="374" y="173" font-size="11" fill="#C8780A" font-weight="700" font-family="system-ui,sans-serif" text-anchor="middle">Sim</text>
+      <!-- C → E (Nao, down) -->
+      <line x1="280" y1="208" x2="280" y2="262" stroke="#CFCCC6" stroke-width="1.5" marker-end="url(#arrowh)"/>
+      <text x="297" y="240" font-size="11" fill="#9E9DA6" font-family="system-ui,sans-serif">Nao</text>
+      <!-- D → E (reconnect) -->
+      <path d="M480,202 L480,290 L350,290" stroke="#CFCCC6" stroke-width="1.5" fill="none" marker-end="url(#arrowh)" stroke-dasharray="4,3"/>
+      <!-- E → F (Sim, right) -->
+      <line x1="348" y1="290" x2="404" y2="290" stroke="#CFCCC6" stroke-width="1.5" marker-end="url(#arrowh)"/>
+      <text x="374" y="281" font-size="11" fill="#C8780A" font-weight="700" font-family="system-ui,sans-serif" text-anchor="middle">Sim</text>
+      <!-- E → G (Nao, down) -->
+      <line x1="280" y1="316" x2="280" y2="370" stroke="#CFCCC6" stroke-width="1.5" marker-end="url(#arrowh)"/>
+      <text x="297" y="348" font-size="11" fill="#9E9DA6" font-family="system-ui,sans-serif">Nao</text>
+      <!-- F → H (reconnect) -->
+      <path d="M480,310 L480,480 L387,480" stroke="#CFCCC6" stroke-width="1.5" fill="none" marker-end="url(#arrowh)" stroke-dasharray="4,3"/>
+      <!-- G → H -->
+      <line x1="280" y1="412" x2="280" y2="458" stroke="#CFCCC6" stroke-width="1.5" marker-end="url(#arrowh)"/>
+      <!-- H → I -->
+      <line x1="280" y1="500" x2="280" y2="546" stroke="#CFCCC6" stroke-width="1.5" marker-end="url(#arrowh)"/>
+      <!-- I → J -->
+      <line x1="280" y1="588" x2="280" y2="616" stroke="#CFCCC6" stroke-width="1.5" marker-end="url(#arrowh)"/>
+      <!-- J → K (Sim) -->
+      <line x1="280" y1="670" x2="280" y2="686" stroke="#CFCCC6" stroke-width="1.5" marker-end="url(#arrowh)"/>
+      <text x="297" y="681" font-size="11" fill="#1A6640" font-weight="700" font-family="system-ui,sans-serif">Sim</text>
+      <!-- J → L (Nao, right) -->
+      <line x1="348" y1="644" x2="404" y2="644" stroke="#CFCCC6" stroke-width="1.5" marker-end="url(#arrowh)"/>
+      <text x="374" y="635" font-size="11" fill="#9E9DA6" font-family="system-ui,sans-serif" text-anchor="middle">Nao</text>
+
+      <!-- NODES -->
+      <!-- A -->
+      <rect x="175" y="12" width="210" height="38" rx="5" fill="#F6F4F0" stroke="#CFCCC6" stroke-width="1.5"/>
+      <text x="280" y="35" text-anchor="middle" font-size="12" fill="#1A1A26" font-family="system-ui,sans-serif" font-weight="500">Cliente relata problema</text>
+      <!-- B -->
+      <rect x="175" y="92" width="210" height="38" rx="5" fill="#F6F4F0" stroke="#CFCCC6" stroke-width="1.5"/>
+      <text x="280" y="115" text-anchor="middle" font-size="12" fill="#1A1A26" font-family="system-ui,sans-serif" font-weight="500">LLM entende contexto</text>
+      <!-- C diamond -->
+      <polygon points="280,156 348,182 280,208 212,182" fill="#F8EDD6" stroke="#C8780A" stroke-width="1.5"/>
+      <text x="280" y="178" text-anchor="middle" font-size="11" fill="#1A1A26" font-family="system-ui,sans-serif">Faltam dados</text>
+      <text x="280" y="192" text-anchor="middle" font-size="11" fill="#1A1A26" font-family="system-ui,sans-serif">essenciais?</text>
+      <!-- D -->
+      <rect x="406" y="162" width="148" height="40" rx="5" fill="#F6F4F0" stroke="#CFCCC6" stroke-width="1.5"/>
+      <text x="480" y="179" text-anchor="middle" font-size="10.5" fill="#1A1A26" font-family="system-ui,sans-serif">Perguntar campos</text>
+      <text x="480" y="193" text-anchor="middle" font-size="10.5" fill="#1A1A26" font-family="system-ui,sans-serif">dos datasets</text>
+      <!-- E diamond -->
+      <polygon points="280,264 348,290 280,316 212,290" fill="#F8EDD6" stroke="#C8780A" stroke-width="1.5"/>
+      <text x="280" y="286" text-anchor="middle" font-size="11" fill="#1A1A26" font-family="system-ui,sans-serif">Existe risco de</text>
+      <text x="280" y="300" text-anchor="middle" font-size="11" fill="#1A1A26" font-family="system-ui,sans-serif">seguranca?</text>
+      <!-- F (danger) -->
+      <rect x="406" y="270" width="148" height="40" rx="5" fill="#FDECEA" stroke="#A83228" stroke-width="1.5"/>
+      <text x="480" y="287" text-anchor="middle" font-size="10.5" fill="#A83228" font-family="system-ui,sans-serif" font-weight="700">urgency =</text>
+      <text x="480" y="301" text-anchor="middle" font-size="10.5" fill="#A83228" font-family="system-ui,sans-serif" font-weight="700">do-not-drive</text>
+      <!-- G -->
+      <rect x="175" y="372" width="210" height="40" rx="5" fill="#F6F4F0" stroke="#CFCCC6" stroke-width="1.5"/>
+      <text x="280" y="396" text-anchor="middle" font-size="11.5" fill="#1A1A26" font-family="system-ui,sans-serif" font-weight="500">Classificar categoria provavel</text>
+      <!-- H (blue = API) -->
+      <rect x="175" y="460" width="210" height="40" rx="5" fill="#D2DFF0" stroke="#2C5B9E" stroke-width="1.5"/>
+      <text x="280" y="477" text-anchor="middle" font-size="10.5" fill="#1A1A26" font-family="system-ui,sans-serif">Buscar casos similares</text>
+      <text x="280" y="491" text-anchor="middle" font-size="10.5" fill="#2C5B9E" font-family="system-ui,sans-serif" font-weight="700">GET /resolutions</text>
+      <!-- I (blue = API) -->
+      <rect x="175" y="548" width="210" height="40" rx="5" fill="#D2DFF0" stroke="#2C5B9E" stroke-width="1.5"/>
+      <text x="280" y="565" text-anchor="middle" font-size="10.5" fill="#1A1A26" font-family="system-ui,sans-serif">Buscar garagens</text>
+      <text x="280" y="579" text-anchor="middle" font-size="10.5" fill="#2C5B9E" font-family="system-ui,sans-serif" font-weight="700">GET /garages</text>
+      <!-- J diamond -->
+      <polygon points="280,618 348,644 280,670 212,644" fill="#F8EDD6" stroke="#C8780A" stroke-width="1.5"/>
+      <text x="280" y="648" text-anchor="middle" font-size="11" fill="#1A1A26" font-family="system-ui,sans-serif">Confianca suficiente?</text>
+      <!-- K (green = success) -->
+      <rect x="175" y="688" width="210" height="40" rx="5" fill="#D4EDE0" stroke="#1A6640" stroke-width="1.5"/>
+      <text x="280" y="705" text-anchor="middle" font-size="10.5" fill="#1A1A26" font-family="system-ui,sans-serif">Responder e gerar</text>
+      <text x="280" y="719" text-anchor="middle" font-size="10.5" fill="#1A6640" font-family="system-ui,sans-serif" font-weight="700">resumo tecnico</text>
+      <!-- L (neutral = handoff) -->
+      <rect x="406" y="624" width="148" height="40" rx="5" fill="#ECEAE5" stroke="#9E9DA6" stroke-width="1.5"/>
+      <text x="480" y="641" text-anchor="middle" font-size="10.5" fill="#1A1A26" font-family="system-ui,sans-serif">Handoff para</text>
+      <text x="480" y="655" text-anchor="middle" font-size="10.5" fill="#6B6A72" font-family="system-ui,sans-serif">atendente humano</text>
+    </svg>
+  </div>
+
+  <h3 class="section-head">Estados da conversa</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Estado</th><th>Objetivo</th></tr></thead>
+      <tbody>
+        <tr><td><code>collecting_context</code></td><td>Coletar <code>customer_description</code>, <code>vehicle_data</code>, <code>city</code> e <code>country</code></td></tr>
+        <tr><td><code>safety_check</code></td><td>Verificar se o cliente pode continuar dirigindo</td></tr>
+        <tr><td><code>clarifying_symptoms</code></td><td>Fazer perguntas curtas sobre o sintoma</td></tr>
+        <tr><td><code>tool_lookup</code></td><td>Consultar <code>GET /resolutions</code> e <code>GET /garages</code></td></tr>
+        <tr><td><code>recommendation_ready</code></td><td>Entregar recomendação final</td></tr>
+        <tr><td><code>handoff_required</code></td><td>Encaminhar para humano</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3 class="section-head">Saída operacional do agente</h3>
+  <p>Esta saída não é um novo modelo de banco. É o resultado operacional da triagem, composto por campos coletados dos datasets e campos inferidos pelo agente.</p>
+  <div class="output-block">
+    <div class="output-label">Exemplo de saída — recommendation_ready</div>
+    <pre>{
+  "conversationState": "recommendation_ready",
+  "urgency": "drive-to-nearest",
+  "faultCategory": "brakes",
+  "recommendedGarageId": "GAR-0002",
+  "similarRepairIds": ["REP-0001", "REP-0179"],
+  "customerMessage": "Pelo ruido ao frear, recomendamos avaliar
+    o sistema de freios o quanto antes.",
+  "technicalSummary": "Cliente relata ruido de metal ao frear em
+    baixa velocidade. Casos similares apontam desgaste severo
+    de pastilhas/discos."
+}</pre>
+  </div>
+
+  <h3 class="section-head">Quando fazer handoff para humano</h3>
+  <ul>
+    <li>O cliente pedir uma pessoa</li>
+    <li>Houver risco alto confirmado</li>
+    <li>A informação estiver contraditória</li>
+    <li>A confiança for baixa após as consultas</li>
+    <li>Não houver garagem compatível nos resultados</li>
+    <li>O caso envolver acidente, seguradora, garantia ou reembolso</li>
+  </ul>
+</section>
+
+
+<!-- ============================================================ CH 3: CÓDIGO -->
+<section class="chapter" id="codigo">
+  <div class="ch-header">
+    <div class="ch-num" aria-hidden="true">03</div>
+    <div class="ch-eyebrow">Capítulo 03 · specs/03-codigo-integracao-atendimento.md</div>
+    <h2 class="ch-title">Código e arquitetura de integração</h2>
+  </div>
+
+  <h3 class="section-head">Arquitetura</h3>
+  <div class="arch-diagram">
+    <div><span class="ch">Telefone / WhatsApp / Webchat</span></div>
+    <div><span class="arr">  ↓</span> <span class="desc">transcrição ou mensagem</span></div>
+    <div><span class="ch">  Agente LLM de triagem</span></div>
+    <div><span class="arr">  ↓</span> <span class="desc">tool call</span></div>
+    <div><span class="api">  search_resolutions</span> <span class="arr">→</span> <span class="api">GET /resolutions</span></div>
+    <div><span class="api">  search_garages    </span> <span class="arr">→</span> <span class="api">GET /garages</span></div>
+    <div><span class="arr">  ↓</span> <span class="desc">resultado</span></div>
+    <div><span class="ch">  Resposta ao cliente</span></div>
+    <div><span class="arr">  ↓</span></div>
+    <div><span class="ch">  Resumo técnico para CRM / atendente / agenda</span></div>
+  </div>
+
+  <h3 class="section-head">Tipo TypeScript — contexto coletado</h3>
+  <p>A integração armazena temporariamente apenas os campos necessários para consultar os datasets existentes:</p>
+  <div class="code-label">TypeScript</div>
+  <pre>type CollectedContext = {
+  customer_description?: string;
+  vehicle_data?: {
+    make?:        string;
+    model?:       string;
+    year?:        number;
+    engine_type?: string;
+    mileage?:     number;
+  };
+  country?: string;
+  city?:    string;
+};</pre>
+
+  <h3 class="section-head">Definição das ferramentas</h3>
+  <div class="code-label">TypeScript</div>
+  <pre>type ToolCall =
+  | {
+      name: "search_resolutions";
+      arguments: {
+        fault_category?: string;
+        urgency?:        "do-not-drive" | "drive-to-nearest" | "book-in";
+        make?:           string;
+        model?:          string;
+        engine_type?:    string;
+        part?:           string;
+        q?:              string;
+      };
+    }
+  | {
+      name: "search_garages";
+      arguments: {
+        country?:      string;
+        city?:         string;
+        brand?:        string;
+        specialism?:   string;
+        part?:         string;
+        certified_ev?: boolean;
+        min_rating?:   number;
+      };
+    };</pre>
+
+  <h3 class="section-head">Prompt base do agente</h3>
+  <pre>Voce e um agente de triagem automotiva para oficinas mecanicas.
+Conduza a conversa em linguagem natural, com perguntas curtas e objetivas.
+Sua prioridade e seguranca: se houver risco, oriente o cliente a parar
+em local seguro e nao dirigir.
+Voce nao deve afirmar diagnostico definitivo. Fale em categoria provavel,
+casos similares e proximo passo recomendado.
+Use ferramentas de leitura para buscar resolucoes historicas e garagens.
+Finalize somente quando tiver urgencia, categoria provavel, mensagem ao
+cliente e resumo tecnico.
+Responda sempre em JSON valido no formato definido.</pre>
+
+  <h3 class="section-head">Esqueleto de orquestração</h3>
+  <div class="code-label">TypeScript</div>
+  <pre>async function runTriageTurn({ llm, api, history, customerMessage }) {
+  const messages = [
+    { role: "system", content: SYSTEM_PROMPT },
+    ...history,
+    { role: "user", content: customerMessage }
+  ];
+
+  for (let step = 0; step &lt; 4; step++) {
+    const response = await llm.complete({
+      messages,
+      tools: [searchResolutionsTool, searchGaragesTool],
+      responseFormat: "json"
+    });
+
+    if (!response.toolCalls?.length) {
+      return JSON.parse(response.content);
+    }
+
+    for (const call of response.toolCalls) {
+      const result =
+        call.name === "search_resolutions"
+          ? await api.get("/resolutions", call.arguments)
+          : await api.get("/garages", call.arguments);
+
+      messages.push({ role: "tool", name: call.name, content: JSON.stringify(result) });
+    }
+  }
+
+  return {
+    conversationState: "handoff_required",
+    similarRepairIds: [],
+    customerMessage: "Vou transferir para um atendente humano.",
+    technicalSummary: "Triagem excedeu o limite de chamadas de ferramenta."
+  };
+}</pre>
+
+  <h3 class="section-head">Eventos mínimos do sistema</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Evento</th><th>Ação</th></tr></thead>
+      <tbody>
+        <tr><td><code>conversation.started</code></td><td>Criar sessão interna</td></tr>
+        <tr><td><code>message.received</code></td><td>Enviar turno para a LLM</td></tr>
+        <tr><td><code>tool.called</code></td><td>Consultar <code>/resolutions</code> ou <code>/garages</code></td></tr>
+        <tr><td><code>recommendation.generated</code></td><td>Exibir resultado ao cliente</td></tr>
+        <tr><td><code>handoff.required</code></td><td>Transferir para atendente humano</td></tr>
+        <tr><td><code>appointment.created</code></td><td>Registrar agendamento no sistema do cliente</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+
+<!-- ============================================================ CH 4: APIS -->
+<section class="chapter" id="apis">
+  <div class="ch-header">
+    <div class="ch-num" aria-hidden="true">04</div>
+    <div class="ch-eyebrow">Capítulo 04 · specs/04-integracao-apis.md</div>
+    <h2 class="ch-title">Integração com APIs read-only</h2>
+  </div>
+
+  <div class="spec-note">
+    <div class="spec-note-icon">◎</div>
+    <div class="spec-note-body">
+      A especificação OpenAPI 3.0 completa está em <strong>openapi.yaml</strong> na raiz do projeto. Os contratos abaixo são o resumo operacional para leitura rápida.
+    </div>
+  </div>
+
+  <p>A API pública tem apenas métodos <code>GET</code>. O agente LLM consulta dados mas não cria, altera ou remove registros. Os datasets ficam em <code>../database/</code>.</p>
+
+  <h3 class="section-head">GET /garages</h3>
+  <p>Retorna oficinas mecânicas filtradas por localização, marca, especialidade, peça, certificação EV e nota.</p>
+
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Parâmetro</th><th>Exemplo</th><th>Descrição</th></tr></thead>
+      <tbody>
+        <tr><td><code>country</code></td><td>UK</td><td>País</td></tr>
+        <tr><td><code>city</code></td><td>London</td><td>Cidade</td></tr>
+        <tr><td><code>brand</code></td><td>Volkswagen</td><td>Marca atendida</td></tr>
+        <tr><td><code>specialism</code></td><td>brakes</td><td>Especialidade técnica</td></tr>
+        <tr><td><code>part</code></td><td>spark plug</td><td>Peça ou item reparável</td></tr>
+        <tr><td><code>certified_ev</code></td><td>true</td><td>Apenas oficinas certificadas para elétricos</td></tr>
+        <tr><td><code>min_rating</code></td><td>4.5</td><td>Nota mínima (0–5)</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="code-label">Exemplo de requisição</div>
+  <pre>GET /garages?city=London&brand=Volkswagen&specialism=brakes</pre>
+
+  <div class="code-label">Resposta</div>
+  <pre>{
+  "total": 1,
+  "items": [{
+    "garage_id":       "GAR-0001",
+    "name":            "North London Auto Centre",
+    "country":         "UK",
+    "city":            "London",
+    "lat": 51.5641, "long": -0.1018,
+    "supported_brands": ["Volkswagen", "Audi", "Skoda", "Seat"],
+    "specialisms":      ["engine_management", "electrical", "diagnostics"],
+    "certified_ev":     false,
+    "capacity_per_day": 8,
+    "serviceable_parts": ["ignition coil", "spark plug"],
+    "num_ramps":        6,
+    "rating":           4.5,
+    "phone":            "+44 20 7946 0001"
+  }]
+}</pre>
+
+  <h3 class="section-head">GET /resolutions</h3>
+  <p>Retorna casos históricos de reparo para apoiar a pré-triagem da LLM. O parâmetro <code>q</code> realiza busca textual em <code>customer_description</code> e <code>resolution</code>.</p>
+
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Parâmetro</th><th>Exemplo</th><th>Descrição</th></tr></thead>
+      <tbody>
+        <tr><td><code>fault_category</code></td><td>brakes</td><td>Categoria da falha</td></tr>
+        <tr><td><code>urgency</code></td><td>drive-to-nearest</td><td>Nível de urgência</td></tr>
+        <tr><td><code>make</code></td><td>Volkswagen</td><td>Marca do veículo</td></tr>
+        <tr><td><code>model</code></td><td>Golf</td><td>Modelo do veículo</td></tr>
+        <tr><td><code>engine_type</code></td><td>petrol</td><td>Tipo de motor</td></tr>
+        <tr><td><code>part</code></td><td>brake pad</td><td>Peça usada na resolução</td></tr>
+        <tr><td><code>q</code></td><td>grinding noise</td><td>Busca textual livre</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="code-label">Exemplo de requisição</div>
+  <pre>GET /resolutions?fault_category=brakes&q=grinding</pre>
+
+  <div class="code-label">Resposta</div>
+  <pre>{
+  "total": 1,
+  "items": [{
+    "repair_id":            "REP-0001",
+    "customer_description": "There's a grinding noise when I press the brakes...",
+    "fault_category":       "brakes",
+    "urgency":              "drive-to-nearest",
+    "resolution":           "Front brake pads worn to metal. Replaced pads and resurfaced discs.",
+    "vehicle_data": {
+      "make": "Volkswagen", "model": "Golf",
+      "year": 2018, "engine_type": "petrol", "mileage": 62400
+    },
+    "parts_needed":         ["front brake pads x2", "brake disc x2"],
+    "resolution_time_hours": 2.0
+  }]
+}</pre>
+
+  <h3 class="section-head">Regras de exposição</h3>
+  <ul>
+    <li>Não expor <code>POST</code>, <code>PUT</code>, <code>PATCH</code> ou <code>DELETE</code>.</li>
+    <li>Não gravar alterações nos JSONs pela API pública.</li>
+    <li>Retornar sempre <code>{ "total": number, "items": [] }</code>.</li>
+    <li>Permitir filtros simples por query string.</li>
+    <li>Tratar <code>urgency = do-not-drive</code> como sinal de segurança para o agente.</li>
+  </ul>
+</section>
+
+
+<!-- ============================================================ CH 5: CONVERSA COMPLETA -->
+<section class="chapter" id="conversa">
+  <div class="ch-header">
+    <div class="ch-num" aria-hidden="true">05</div>
+    <div class="ch-eyebrow">Capítulo 05 · specs/05-exemplo-conversa-completa.md</div>
+    <h2 class="ch-title">Exemplo de conversa completa</h2>
+  </div>
+
+  <div class="chat-section-intro">
+    <strong>Cenário:</strong> cliente liga para a oficina relatando barulho ao frear. Veículo: Volkswagen Golf 2018, gasolina. Localização: Londres, UK. A conversa percorre 5 estados e termina em <strong>recommendation_ready</strong> sem handoff humano — dentro do limite de 4 chamadas de ferramenta.
+  </div>
+
+  <!-- Phone UI -->
+  <div class="phone-scene">
+    <div class="phone-frame">
+      <div class="phone-status">
+        <span>14:32</span>
+        <span>&#9679;&#9679;&#9679;</span>
+      </div>
+      <div class="phone-header">
+        <div class="contact-name">Oficina Central</div>
+        <div class="contact-status">Atendimento automatico ativo</div>
+      </div>
+      <div class="chat-body">
+
+        <!-- Turn 1 -->
+        <div class="chat-segment">
+          <div class="chat-who client">Cliente</div>
+          <div class="bubble client">Ola, meu carro esta fazendo um barulho horrivel quando eu piso no freio.</div>
+        </div>
+        <div class="chat-segment">
+          <div class="chat-who agent">Agente · collecting_context</div>
+          <div class="bubble agent">Ola! <span class="hi">Isso pode ser importante para sua seguranca.</span> O pedal do freio ainda esta respondendo normalmente? O carro para sem demora?</div>
+        </div>
+
+        <!-- Turn 2 -->
+        <div class="chat-segment">
+          <div class="chat-who client">Cliente</div>
+          <div class="bubble client">Sim, ainda para, mas o barulho e muito alto. Parece metal raspando.</div>
+        </div>
+        <div class="chat-segment">
+          <div class="chat-who agent">Agente · safety_check</div>
+          <div class="bubble agent">Entendido. <span class="hi">Barulho de metal ao frear pode indicar pastilhas muito desgastadas.</span> Se o pedal baixar, nao dirija. Qual e a marca e modelo do seu carro, e em que cidade esta?</div>
+        </div>
+
+        <!-- Turn 3 -->
+        <div class="chat-segment">
+          <div class="chat-who client">Cliente</div>
+          <div class="bubble client">E um Volkswagen Golf 2018, gasolina. Estou em Londres.</div>
+        </div>
+        <div class="chat-segment">
+          <div class="chat-who agent">Agente · clarifying_symptoms</div>
+          <div class="bubble agent">Perfeito. Quantos quilometros aproximados o carro tem?</div>
+        </div>
+
+        <!-- Turn 4 - tool calls -->
+        <div class="chat-segment">
+          <div class="chat-who client">Cliente</div>
+          <div class="bubble client">Uns 62 mil quilometros.</div>
+        </div>
+        <div class="bubble tool-call">&#8635; tool_lookup · search_resolutions(fault_category=brakes, make=Volkswagen, q=grinding noise)</div>
+        <div class="bubble tool-call">&#8635; tool_lookup · search_garages(city=London, brand=Volkswagen, specialism=brakes, part=front brake pads)</div>
+
+        <!-- Turn 5 - recommendation -->
+        <div class="chat-segment">
+          <div class="chat-who agent">Agente · recommendation_ready</div>
+          <div class="bubble agent"><span class="hi">Southwark Brake &amp; Tyre</span> — especializada em freios, atende Volkswagen, nota 4.7.<br><br>Tel: +44 20 7946 0002<br><br>Va com cuidado ate la. Nao dirija em estrada ate resolver. Prazo estimado: 2 horas.</div>
+        </div>
+
+      </div>
+      <div class="phone-footer">
+        <div class="phone-input-bar">Escreva uma mensagem...</div>
+        <div class="phone-send">&#10148;</div>
+      </div>
+    </div>
+  </div>
+
+  <h3 class="section-head">Saída operacional gerada</h3>
+  <div class="output-block">
+    <div class="output-label">JSON entregue ao CRM / atendente</div>
+    <pre>{
+  "conversationState":   "recommendation_ready",
+  "urgency":             "drive-to-nearest",
+  "faultCategory":       "brakes",
+  "recommendedGarageId": "GAR-0002",
+  "similarRepairIds":    ["REP-0001"],
+  "customerMessage":     "Sintoma indica desgaste severo de pastilhas
+    dianteiras. Va com cuidado ate a oficina. Evite estradas.",
+  "technicalSummary":    "VW Golf 2018 petrol, ~62.000km, London UK.
+    Ruido de metal ao frear em baixa velocidade. Freio responde.
+    Caso REP-0001: pastilhas gastas ate o metal, discos.
+    Urgencia: drive-to-nearest. GAR-0002 tem specialism brakes,
+    atende VW, tem as pecas. Tempo estimado: 2h."
+}</pre>
+  </div>
+
+  <h3 class="section-head">Resumo dos estados percorridos</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>#</th><th>Estado</th><th>O que aconteceu</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td><code>collecting_context</code></td><td>Cliente relatou o sintoma inicial</td></tr>
+        <tr><td>2</td><td><code>safety_check</code></td><td>Agente verificou risco imediato e coletou marca/modelo/cidade</td></tr>
+        <tr><td>3</td><td><code>clarifying_symptoms</code></td><td>Agente coletou quilometragem</td></tr>
+        <tr><td>4</td><td><code>tool_lookup</code></td><td>Chamou <code>search_resolutions</code> e <code>search_garages</code></td></tr>
+        <tr><td>5</td><td><code>recommendation_ready</code></td><td>Entregou recomendação e gerou resumo técnico</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+
+<!-- ============================================================ FOOTER -->
+<footer>
+  <div>
+    <div class="footer-brand">TRIAGEM AGENTIC</div>
+    <div class="footer-desc">Especificação do sistema de atendimento para oficinas mecânicas</div>
+  </div>
+  <div class="footer-files">
+    <code>specs/ · database/ · openapi.yaml · docs/</code><br>
+    Versão 1.0 — 2026
+  </div>
+</footer>
+
+</div><!-- /page -->
+</body>
+</html>
